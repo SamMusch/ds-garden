@@ -37,28 +37,11 @@ word_count: 239
 
 ### Model complexity / Regularization
 
-Diagnose under/overfit using a **learning curve**. [Image](https://i.imgur.com/ncGLcfT.png)
-
-- **Overfitting**: use *early stopping* or *regularization*.
-
-
-!!! sam
-    **Regularization**
-
-    - **Ridge ($\ell_2$)**: shrinks weights smoothly; good default; sensitive to scaling.
-
-        - Corresponds to *RMSE* and the *Euclidean* norm
-
-    - **Lasso ($\ell_1$)**: drives some weights to zero (feature selection); can “bounce” near optimum—reduce LR over time.
-
-        - Corresponds to *MAE* and the *Manhattan* norm
-
-    - **Elastic Net**: mix of L1/L2; often preferred over pure Lasso when p>m or features are correlated.
-
-    Start with Ridge, consider Lasso/Elastic Net if you expect sparsity.
+See [[Regularization]].
 
 
 ### Evaluation
+See [[Lift]].
 
 !!! sam
 
@@ -71,5 +54,3 @@ Diagnose under/overfit using a **learning curve**. [Image](https://i.imgur.com/n
     - **SMAPE** = Symmetric mean absolute percentage error.
 
         - Goes from 0 to 200%. Apply when comparing average error of different models. Does not apply when we are looking at each observation.
-
-    **Lift**: Ranked by their predicted number, comparing to the average. [Image](https://i.imgur.com/np7zERs.png)

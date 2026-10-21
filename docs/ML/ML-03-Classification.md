@@ -75,16 +75,7 @@ word_count: 1654
 
 
 
-#### Regularization
-
-Helps prevent **overfitting** by penalizing large coefficients.
-
-| **Type**                  | **Penalty**                         | **Key Characteristics**                                                                                                                                               |
-| ------------------------- | ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **L1 (Lasso)**            | Sum of *absolute* values of weights | - Encourages sparsity (some coefficients may become zero)<br/>- Can be unstable with highly correlated features<br/>- Avoids using all features if many are redundant |
-| **L2 (Ridge)**            | Sum of *squared* values of weights  | - Tends to shrink coefficients but rarely sets any to zero<br/>- More stable in the presence of correlated features                                                   |
-| **Elastic Net (L1 + L2)** | Combination of L1 and L2 penalties  | - Useful when multiple correlated features are suspected<br/>- Retains feature selection from L1 while benefiting from L2’s stability                                 |
-
+#### [[Regularization]]
 
 
 ### DT Purity
@@ -150,7 +141,7 @@ Cost-Benefit Approach
 | Within  | **ROC Curve**<br> <br>Receiver Operating Characteristic | Plots TPR vs. FPR at different probability thresholds.                                                                | Offers insight into the trade-off between TP & FP.                                                                         | **Bad**. When negative class is large, the FPR remains deceptively low, which makes ROC curve look overly optimistic. |
 | Either  | **AUC**<br><br>Area Under the ROC Curve                 | A single-number summary (the area under the ROC curve).                                                               | $\text{AUC} = 1$ indicates a perfect model. <br><br>$\text{AUC} = 0.5$ indicates a model with no discriminative power.     | -                                                                                                                     |
 | Either  | **Precision-Recall Curve**                              | Plots precision vs. recall as the decision threshold varies.                                                          | Especially useful for imbalanced datasets, or when false positives and false negatives incur high costs.                   | **Good**. Focuses on the minority class, where precision and recall are most critical.                                |
-| Across  | **Lift Chart**                                          | Compares the model’s performance against a random baseline.                                                           | Shows how many more positives are identified by the model compared to random selection.                                    | **Good**. Especially relevant if you’re trying to identify a small minority class more effectively than chance.       |
+| Across  | **[[Lift]] Chart**                                      | Compares the model’s performance against a random baseline.                                                           | Shows how many more positives are identified by the model compared to random selection.                                    | **Good**. Especially relevant if you’re trying to identify a small minority class more effectively than chance.       |
 | Across  | **Gain Chart**                                          | Displays cumulative gain (the fraction of positives identified) as you move through the sorted predictions.           | Similar to Lift, it shows the improvement gained by the model over random selection.                                       | **Good**. Like the Lift chart, it highlights model performance on minority classes.                                   |
 | Across  | **Cumulative Response Curve**                           | Shows the proportion of positive instances captured as you move through the ranked predictions.                       | Commonly used in marketing and lead-generation applications to understand how quickly you capture most of the “yes” cases. | -                                                                                                                     |
 | Within  | **Validation Curve**                                    | Plots the training and validation scores across different levels of model complexity (e.g., varying hyperparameters). | Helps diagnose overfitting or underfitting by showing whether the model performance is improving or plateauing.            | -                                                                                                                     |

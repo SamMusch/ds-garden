@@ -156,15 +156,11 @@ Pg 323 | [Paper by Leslie Smith](https://arxiv.org/abs/1803.09820)
 
 === "Overfitting"
 
-    - *Regularization*: apply penalty in the loss function (when weight & bias are too high from layer to layer)
+    - *Regularization* (linked below)
 
-        - L1 (absolute/lasso): takes irrelevant features ⟶ sets weights to 0
+    - _Early stopping_: limit number of epochs when validation error stops improving
 
-        - L2 (squares/ridge): takes irrelevant features ⟶ shrinks weights smoothly
-
-    - *Early stopping*: limit number of epochs when validation error stops improving
-
-    - *Drop out*: 
+    - _Drop out_:
 
         - Use separate mini batches ⟶ remove a certain percent from each training batch for each layer (Need to multiply all weights by `1 - drop %`)
 
@@ -182,6 +178,8 @@ Pg 323 | [Paper by Leslie Smith](https://arxiv.org/abs/1803.09820)
 
     - [Categorial/Ordinal Guide](https://towardsdatascience.com/an-overview-of-categorical-input-handling-for-neural-networks-c172ba552dee)
 
+
+[Regularization](Regularization)
 
 ### Why not just add more layers?
 

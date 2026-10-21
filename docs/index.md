@@ -53,6 +53,17 @@
   - [_ML-MOC](ML/ML-MOC/) — 0.3 min
   - [ML-TS](ML/ML-TS/) — 15.7 min
 
+**ML-Atomic/**
+
+  - [Lift](ML-Atomic/Lift/)
+  - [Over-Under-Fitting](ML-Atomic/Over-Under-Fitting/)
+  - [Random-Subspaces-Patches](ML-Atomic/Random-Subspaces-Patches/)
+  - [Regularization](ML-Atomic/Regularization/)
+  - [TS-Forecasting-Methods](ML-Atomic/TS-Forecasting-Methods/)
+  - [TS-Stationarity](ML-Atomic/TS-Stationarity/)
+  - [TS-Windowing](ML-Atomic/TS-Windowing/)
+  - [Vanishing-Gradients](ML-Atomic/Vanishing-Gradients/)
+
 **Statistics/**
 
   - [Statistics-Taxonomy](Statistics/Statistics-Taxonomy/) — 4 min
