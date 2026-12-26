@@ -706,7 +706,7 @@ Early Stopping Callback:
 
 3. RNNs are useful when we have lots of high-frequency data and the signal:noise ratio is high
 
-Gradient update: 
+Gradient update:
 $\text{New weight} = Weight - LR \: * \: Gradient$
 
 During backpropagation, RNNs suffer from vanishing gradient. When going from start to finish, the updates will be too small and the network won't learn.

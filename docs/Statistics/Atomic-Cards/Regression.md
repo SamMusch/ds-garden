@@ -50,7 +50,6 @@ word_count: 1048
 
 6. **Check residual assumptions** — Residuals should meet normality, homoscedasticity, etc.
 
-
 **Process Model:**  
 $Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \dots + \varepsilon$
 
@@ -146,7 +145,6 @@ This table shows how **Analysis of Variance** partitions the variability in $Y$.
     2. **Standardized Residual:** Divide this by the estimated standard error of ALL residuals. (Converts into standard scale.)
 
 
-
 ### Multicollinearity
 
 - Doesn’t affect **overall** $F$-stat or $R^2$, but affects the **individual** $\beta$ estimates (they can become unstable or imprecise).  
@@ -207,8 +205,6 @@ This table shows how **Analysis of Variance** partitions the variability in $Y$.
 | Y           ~   log(X) | %               | U          |
 | log(Y)   ~   X         | U               | % pt       |
 | log(Y)   ~   log(X)    | %               | %          |
-
-
 
 ---
 

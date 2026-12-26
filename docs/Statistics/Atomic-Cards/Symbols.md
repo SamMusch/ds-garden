@@ -16,7 +16,6 @@ word_count: 802
 
 - [Notation 1](https://i.imgur.com/rBYj5af.png) | [Notation 2](https://i.imgur.com/VuvIuZL.png) - There were in my probability notes from the Stanford course, not sure how useful they are.
 
-
 **Specific to pop vs sample**
 
 |                  |                    | **Population Parameter (Greek)** | **Sample Statistic (Latin)** |
@@ -31,8 +30,6 @@ word_count: 802
 | Regression       | Slope          | $\beta$                          | $\hat{\beta}$ or $b$         |
 | Regression       | Intercept      | $\beta_0$                        | $\hat{\beta}_0$ or $a$       |
 
-
-
 **Not specific to pop vs sample**
 
 | Symbol Name         | Used For                                                 | **Population Parameter (Greek)** | **Sample Statistic (Latin)** |            |
@@ -46,7 +43,6 @@ word_count: 802
 | X, Y, Z, T          | **Random variables**                                     |                                  |                              |            |
 | x, y, z, t          | **Values** of random variable                            |                                  |                              |            |
 
-
 ## Combinatorial Operators
 
 | Symbol Name                   | Explanation                                |
@@ -59,9 +55,7 @@ word_count: 802
 | $\binom{n}{r_1, \ldots, r_k}$ | Multinomial coefficient                    |
 | $\left(\binom{n}{r}\right)$   | Multiset coefficient ($n$ multichoose $r$) |
 
-
 ## Stats vs Probability
-
 
 Notational differences arise because the two fields approach similar concepts from different perspectives:
 
@@ -79,6 +73,7 @@ Here’s a detailed breakdown of the notational differences:
 - Values they take are denoted with lowercase letters ($x, y, z$).
 
 - Example: "The random variable $X$ has a value $x$ with probability $P(X = x)$."
+
 ###### **Statistics**:
 
 - Observed data points (realizations of random variables) are denoted with lowercase letters ($x, y, z$).
@@ -102,6 +97,7 @@ Here’s a detailed breakdown of the notational differences:
   - Correlation: $\rho$
 
 - These are treated as **fixed and known** quantities.
+
 ###### **Statistics**:
 
 - Sample-based estimates of these parameters use Latin letters or "hat" notation:

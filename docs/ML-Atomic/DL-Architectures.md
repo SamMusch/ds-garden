@@ -28,7 +28,7 @@ For NN architectures:
 
 ### What stays the same
 
-- **Training loop**: initialize weights → forward pass → compute loss → backpropagate gradients → update weights → repeat over mini-batches & epochs.
+- **Training loop**: initialize weights ⟶ forward pass ⟶ compute loss ⟶ backpropagate gradients ⟶ update weights ⟶ repeat over mini-batches & epochs.
 
 - **Nonlinear activations** between layers: see [[DL-Activation-Functions]].
 

@@ -84,7 +84,6 @@ LangChain has abstracted these algorithms ⟶ retrievers.
     3. **Web info**: Connect to Wikipedia / Arxiv / AskNews / etc. See [Langchain](https://python.langchain.com/v0.2/docs/integrations/retrievers/) .
 
 
-
 ## 2. Augmentation
 Apply **prompt engineering**. Goal is to best augment the **LLM** with the **Q** & **retrieved info**.
 
@@ -95,10 +94,9 @@ Apply **prompt engineering**. Goal is to best augment the **LLM** with the **Q**
 | *Few-shot*               | Provide examples in prompt                                           |
 | *Chain-of-thought (CoT)* | Provide intermediate reasoning steps                                 |
 
-
 ## 3. Generation
 
-Key question: **Which LLM to use?** 
+Key question: **Which LLM to use?**
 
 Consider these 3 major themes.
 

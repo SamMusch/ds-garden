@@ -14,7 +14,6 @@ word_count: 158
 
 Beginning of December.
 
-
 **Folder**: [llm_code](https://github.com/SamMusch/llm_code/tree/master)
 
 - **now**: most core moving parts of a RAG system
@@ -55,7 +54,6 @@ Beginning of December.
 - LangSmith tracing
   </div>
 </div>
-
 
 
 !!! sam

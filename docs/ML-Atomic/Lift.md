@@ -35,7 +35,7 @@ Example: 2% of customers respond overall, and the top 10% by model score respond
 | **Lift chart**                                    | % of population targeted (ranked)   | Lift (rate ÷ baseline rate)     | Flat line at 1  |
 | **Cumulative gains** (= cumulative response curve) | % of population targeted (ranked)   | % of all positives captured     | Diagonal        |
 
-The gains chart and the cumulative response curve are the same chart under two names. 
+The gains chart and the cumulative response curve are the same chart under two names.
 The lift curve is the gains curve divided by the diagonal.
 
 ### When to use

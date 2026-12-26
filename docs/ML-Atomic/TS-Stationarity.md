@@ -34,7 +34,7 @@ $Y_t = Y_{t-1} + \varepsilon_t$. The errors accumulate, so the variance grows wi
 
 - **ACF**: decays very slowly for a nonstationary series.
 
-- **ADF test**: null hypothesis = unit root (nonstationary). High p-value → can't reject → difference the series. Low p-value → stationary.
+- **ADF test**: null hypothesis = unit root (nonstationary). High p-value ⟶ can't reject ⟶ difference the series. Low p-value ⟶ stationary.
 
 ### Making a series stationary
 

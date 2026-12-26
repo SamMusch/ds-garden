@@ -56,7 +56,6 @@ word_count: 562
     Source data could be in many formats: md / data lakes / data warehouses / internet
 
 
-
 ## 2-Chunk
 !!! sam
     **steps**:
@@ -88,7 +87,6 @@ word_count: 562
     - *Semantic*: sentence groups are based on semantic similarity
 
     **method considerations**: Nature of source content / use case / embedding model
-
 
 
 ## 3-Embed
@@ -126,7 +124,6 @@ word_count: 562
     | *FastText*                                                                                   | Meta            | shallow NN, extends Word2Vec                   |
     | *<abbr title="Embeddings from Language Models">ELMo</abbr>*                                  | Allen Institute | for Q&A and sentiment                          |
     | *<abbr title="Bidirectional Encoder Representations from Transformers">BERT</abbr>* (Transf) | Google          | provides contextualized word embeddings via bi |
-
 
 
 ## 4-Store

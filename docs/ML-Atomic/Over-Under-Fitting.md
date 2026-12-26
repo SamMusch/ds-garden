@@ -20,13 +20,13 @@ A model **overfits** when it learns the noise in its training data and fails to 
 
 Expected generalization error = **bias²** + **variance** + **irreducible error**
 
-- **Bias**: error from wrong assumptions (e.g., assuming linear when the relationship is quadratic). High bias → underfitting.
+- **Bias**: error from wrong assumptions (e.g., assuming linear when the relationship is quadratic). High bias ⟶ underfitting.
 
-- **Variance**: error from sensitivity to small variations in the training data. High variance → overfitting.
+- **Variance**: error from sensitivity to small variations in the training data. High variance ⟶ overfitting.
 
 - **Irreducible error**: noise in the data itself. Only better data (fixing sources, removing outliers) reduces it.
 
-More model complexity → bias ↓, variance ↑. The goal is the sweet spot between the two.
+More model complexity ⟶ bias ↓, variance ↑. The goal is the sweet spot between the two.
 
 ### Diagnosing
 

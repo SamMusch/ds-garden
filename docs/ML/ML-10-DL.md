@@ -24,11 +24,9 @@ Links
 
 [Forward Pass](https://i.imgur.com/WmSn5ZH.jpeg)
 
-
 **Ch 10**: introduce ANNs ⟶ move on to MLPs ⟶ other chapters for other architectures
 
 Architectures compared: see [[DL-Architectures]].
-
 
 Key concepts:
 
@@ -81,7 +79,7 @@ An MLP is composed of:
 
 Notes
 
-- Every layer except the output layer includes a bias neuron and is fully connected to the next layer. 
+- Every layer except the output layer includes a bias neuron and is fully connected to the next layer.
 
 #### Equation
 
@@ -108,7 +106,6 @@ Notes
     $\Theta$ = activation function
 
 
-
 !!! sam
     Pg 290: Backpropagation is **Gradient Descent** but using an efficient technique for computing the **gradients** automatically.
 
@@ -132,7 +129,6 @@ Notes
     4. (Backwards) Uses chain rule to find how much each **connection** contributed to total error working from final layer to initial layer
 
     5. (Gradient descent) Adjust the connection weights
-
 
 
 ### Hyperparameters
@@ -193,7 +189,7 @@ Activation functions: see [[DL-Activation-Functions]].
 See [[DL-Vanishing-Gradients]].
 
 !!! sam
-    **Root cause**: Backprop _multiplies_ gradients layer-by-layer from later layers → early layers, so small factors compound toward 0 and large ones blow up
+    **Root cause**: Backprop _multiplies_ gradients layer-by-layer from later layers ⟶ early layers, so small factors compound toward 0 and large ones blow up
 
     **Problems**
 

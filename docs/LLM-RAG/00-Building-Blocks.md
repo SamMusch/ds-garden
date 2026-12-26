@@ -72,7 +72,6 @@ Sources
     - **do**: let LLMs store & present knowledge
 
 
-
 ### LangChain
 
 !!! sam
@@ -132,8 +131,6 @@ LangSmith
     - *LangSmith*: quality control
 
 
-
-
 ### Similarity
 
 !!! sam
@@ -144,7 +141,6 @@ LangSmith
     - *cosine similarity*: use **angles**. (0 deg = similar, 90 deg = unrelated, 180 deg = opposite)
 
     - *euclidean distance*: use **distance**
-
 
 
 ### Embedding
@@ -158,8 +154,8 @@ LangSmith
     **data**: `dog`, `bark`, `fly`
     **similarities** (2D):
 
-    - **x-axis**: *grammatically* ---> `fly` & `bark` are close (verbs)
+    - **x-axis**: *grammatically* ⟶ `fly` & `bark` are close (verbs)
 
-    - **y-axis**: *contextually* ---> `dog` & `bark` are close
+    - **y-axis**: *contextually* ⟶ `dog` & `bark` are close
 
     ![](https://i.imgur.com/B6PJCBN.png)

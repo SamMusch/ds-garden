@@ -18,7 +18,7 @@ word_count: 170
 
 - **is**: an open-source **standard** for collecting/exporting telemetry data
 
-- **purpose**: to provide observability into apps 
+- **purpose**: to provide observability into apps
 
 Key Concepts
 

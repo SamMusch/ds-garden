@@ -40,7 +40,6 @@ word_count: 697
 
 - **Assumptions**: Linearity, exogeneity, i.i.d. sampling, no perfect collinearity, homoskedastic errors.
 
-
 ## 1. Estimators and Estimates
 
 ### Key Concept 3.1

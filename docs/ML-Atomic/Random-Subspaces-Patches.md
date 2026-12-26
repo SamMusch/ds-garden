@@ -28,6 +28,6 @@ These are sampling strategies, not separate algorithms. In sklearn, each one is 
 | **Random Subspaces** | `bootstrap=False`, `max_samples=1.0`         | `bootstrap_features=True` and/or `max_features` < 1.0 |
 | **Random Patches**   | `max_samples` < 1.0 (either `bootstrap` value) | `bootstrap_features=True` and/or `max_features` < 1.0 |
 
-**Effect**: sampling features adds diversity among predictors → lower variance, at the cost of slightly higher bias. Most useful with high-dimensional inputs (e.g., images). See [[Over-Under-Fitting]].
+**Effect**: sampling features adds diversity among predictors ⟶ lower variance, at the cost of slightly higher bias. Most useful with high-dimensional inputs (e.g., images). See [[Over-Under-Fitting]].
 
 **vs Random Forest**: Random Subspaces and Random Patches draw a feature subset **once per predictor**. A random forest draws a new random feature subset **at every split** inside each tree (`max_features`), on top of bagging the rows.

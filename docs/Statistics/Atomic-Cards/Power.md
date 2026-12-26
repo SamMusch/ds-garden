@@ -39,7 +39,6 @@ pwr.t.test(d = 0.81,       # Cohen
 # n = 14.3 people per test/control, round up to 15. (Since we testing against some known average, it'll just be 15 people total.)
 ```
 
-
 ```r
 # Proportions
 library(pwr)
@@ -50,7 +49,6 @@ pwr.p.test(h = 0.5,        # Cohen
            alternative = "two.sided")
 
 ```
-
 
 ### If we already ran the test, how much power is there?
 
@@ -66,7 +64,6 @@ pwr.t.test(d = 0.81,
 
 # power = 0.92. This is larger than 80%, so we're good to go.
 ```
-
 
 ```r
 # Proportions

@@ -50,7 +50,6 @@ There are 2 sources of info:
 
 Overall, a **LLMxRAG** system's purpose is to enhance an LLM's accuracy & relevance.
 
-
 ---
 ### Acronyms
 
@@ -76,7 +75,6 @@ Overall, a **LLMxRAG** system's purpose is to enhance an LLM's accuracy & releva
     - `A` | The *augmentation* where we send R to LLM
 
     - `G` | The *generation* process where answer Q
-
 
 
 ### Hierarchies
@@ -173,7 +171,6 @@ Images from textbook:
 - **Hierarchy 1**: [Layers](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9781633435858/files/OEBPS/Images/CH07_F06_Kimothi.png) (just the *critical layers*)
 
 - **Hierarchy 2**: [Pipelines](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9781633435858/files/OEBPS/Images/CH07_F01_Kimothi.png)
-
 
 !!! sam
     RAG system analogy

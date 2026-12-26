@@ -21,7 +21,7 @@ Classical methods, from simplest to most complex. Always compare a model against
 | **Average / moving average**   | Mean of all, or of the last *k*, observations                            | Smooths noise, but lags behind a trend and doesn't anticipate seasonality             |
 | **Exponential smoothing**      | Weighted average with exponentially decaying weights (newest weighted most) | Simple ES ≈ ARIMA(0,1,1). Holt adds a trend term; Holt–Winters adds seasonality     |
 | **ARIMA / SARIMA**             | Fitted AR and MA terms on the differenced series (+ seasonal terms)      | Requires [[TS-Stationarity]] after differencing                                       |
-| **ML / DL** (dense, RNN, LSTM) | Learned from windowed (input → label) samples                            | See [[TS-Windowing]]                                                                  |
+| **ML / DL** (dense, RNN, LSTM) | Learned from windowed (input ⟶ label) samples                            | See [[TS-Windowing]]                                                                  |
 
 *h* = forecast horizon, *m* = seasonal period.
 
@@ -42,4 +42,4 @@ A moving average alone can't anticipate trend or seasonality, so:
 
 - **Roll-forward partitioning** (= **walk-forward validation**): forecast the next period, add its actual values to the training history (refitting if needed), then forecast the following period. It mimics production but is slower.
 
-- **Workflow**: tune on train → validation. Estimate production performance on train + validation → test. For production, retrain on all the data.
+- **Workflow**: tune on train ⟶ validation. Estimate production performance on train + validation ⟶ test. For production, retrain on all the data.

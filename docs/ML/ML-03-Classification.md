@@ -29,7 +29,6 @@ word_count: 1516
 | **Logistic Regression** | Estimates the probability of each class via a **linear combination** of features passed through a **sigmoid** (or softmax) function, making it a **parametric** model. | **Parametric**     | **C**: Inverse regularization strength. <br><br>**multi_class**: One-vs-Rest or multinomial. <br><br>**Regularization** type                                      | Interpretable coefficients. <br><br>Can incorporate **regularization** <br><br>Good when data is linearly (or log-linearly) separable.   | May struggle with highly non-linear relationships. <br><br>Sensitive to outliers if **regularization** is not used properly. Assumes linear (or log-linear) deci-bound.                            | **L1 (Lasso)** <br><br>**L2 (Ridge)** <br><br>**Elastic Net**: Combo of L1 and L2.              |
 | **Decision Trees**      | Splits data into **hierarchical** branches based on feature values, aiming to maximize “purity” at each split.                                                         | **Non-parametric** | **max_depth**: Maximum tree depth.<br><br>**min_samples_leaf**: Minimum samples required in a leaf node. <br><br>Splitting **criterion** (e.g., Gini or Entropy). | Highly interpretable <br><br>Handles numeric & categorical <br><br>Don't need scaling or dummies. <br><br>Handles multi-output problems. | **Overfitting** if grown without constraints. <br><br>Greedy splitting may not yield a global optimum. <br><br>Sensitive to data imbalance. <br><br>Can struggle with certain complex interactions | Indirectly via **max_depth**, **min_samples_leaf**, etc. <br><br>Pruning can reduce overfitting |
 
-
 ### Logistic
 
 !!! sam
@@ -44,7 +43,6 @@ word_count: 1516
     $P(Y = 1 \mid X) = \frac{1}{1 + e^{-(\beta_0 + \beta_1 X)}}$
 
     [Image | Logistic Regression Sigmoid Curve](https://images.prismic.io/encord/434cb8dd-bf4d-4b00-95b6-12fda6d97dc7_Logistic+Regression.png?auto=compress%2Cformat&fit=max)
-
 
 
 !!! sam
@@ -63,10 +61,7 @@ word_count: 1516
     6. **Final model:** Use the adjusted weights to make predictions on new data.
 
 
-
-
 #### [[Regularization]]
-
 
 ### DT Purity
 
@@ -76,8 +71,6 @@ To decide how to split a node, algorithms maximize the "purity" of the resulting
 | ----------------- | ------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------- |
 | **Gini Impurity** | 0 (pure) to 0.5 (impure) | Uses squares of class probabilities: `1 - Σ pᵢ²`   | - Slightly faster to compute<br>- Tends to isolate the most frequent class |
 | **Entropy**       | 0 (pure) to 1 (impure)   | Uses logs of class probabilities: `-Σ pᵢ log₂(pᵢ)` | - Tends to produce slightly more balanced splits                           |
-
-
 
 ## Evaluation
 
@@ -112,7 +105,6 @@ Cost-Benefit Approach
 | **Precision**                         | $\frac{TP}{TP + FP}$ |
 | **Recall (Same as TPR)**              | $\frac{TP}{TP + FN}$ |
 
-
 ### Model Evaluation Techniques
 
 `Scope`
@@ -133,8 +125,6 @@ Cost-Benefit Approach
 | Across  | **Cumulative Gains**<br><br>aka Cumulative Response Curve | Shows the proportion of positive instances captured as you move through the ranked predictions. See [[Lift]]. | Shows the improvement over random selection. Commonly used in marketing and lead-generation to understand how quickly you capture most of the “yes” cases. | **Good**. Like the Lift chart, it highlights model performance on minority classes. |
 | Within  | **Validation Curve**                                    | Plots the training and validation scores across different levels of model complexity (e.g., varying hyperparameters). | Helps diagnose overfitting or underfitting by showing whether the model performance is improving or plateauing.            | -                                                                                                                     |
 
-
-
 ### Single-Value Measures
 
 | **Metric**                                 | **What**                                                                                                                                                                          | **Why**                                                                                                                               | **Imbalanced Data Suitability**                                                                              |
@@ -142,9 +132,6 @@ Cost-Benefit Approach
 | **F-Measure (F1 Score)**                   | The harmonic mean of precision and recall: <br> $F1 = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}$                                    | Combines precision and recall into a single metric, weighting them equally.                                                           | **Good**. Highlights performance on the minority class, where both precision and recall can be low.          |
 | **Matthews Correlation Coefficient (MCC)** | A correlation coefficient between observed and predicted classifications: <br> $\text{MCC} = \frac{(TP \times TN) - (FP \times FN)}{\sqrt{(TP + FP)(TP + FN)(TN + FP)(TN + FN)}}$ | Accounts for all four quadrants (\(TP, TN, FP, FN\)) and provides a balanced measure even if the classes are of very different sizes. | **Good**. MCC is often more informative than accuracy and works well with imbalanced classes.                |
 | **Cohen’s Kappa**                          | Measures agreement between the model’s predictions and the true labels, adjusted for chance agreement.                                                                            | In imbalanced scenarios, a model might appear good by randomly guessing the majority class. Kappa accounts for this chance agreement. | **Mostly good**. While it adjusts for chance, it can still be influenced by highly imbalanced distributions. |
-
-
-
 
 ## Classification Code
 

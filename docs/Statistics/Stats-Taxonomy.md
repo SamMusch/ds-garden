@@ -37,8 +37,6 @@ word_count: 804
 |                                                               | **ML/DM**                               | Predictive modeling                                                                                                                                                   |
 |                                                               |                                         | **Unsupervised**: [[Anomaly-Detection]], [[Association-Rules]]                                                                                                        |
 
-
-
 # Taxonomy - Detailed
 ## 1. Foundations
 
@@ -129,7 +127,6 @@ Descriptive statistics summarize and describe the features of a data set, whethe
   - Histograms, Density Plots, Boxplots  
   [[RelativePosition-EmpiricalRule-Chebyshev]]
 
-
 ### 2.2 Exploratory Data Analysis (EDA)
 [[EDA]]
 
@@ -188,7 +185,6 @@ Inferential methods go beyond describing observed data; they aim to draw conclus
   - Null vs. Alternative Hypotheses  
 
   - p-values, Type I & II Errors, Power  
-
 
 ### 3.2 Regression and Correlation
 *Why*: Core tool for modeling relationships between variables.

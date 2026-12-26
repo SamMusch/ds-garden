@@ -30,7 +30,6 @@ word_count: 656
         - Improve **accuracy**, **speed**, or **reasoning** in specific contexts.
 
 
-
 3 most popular RAG variants
 <div class="hb-row" markdown="block">
   <div class="hb-col" markdown="block">
@@ -49,7 +48,6 @@ word_count: 656
 - Adds LLM agents for *routing*, *tool use*, and *adaptive retrieval*.
   </div>
 </div>
-
 
 
 ## 1. Multimodal RAG

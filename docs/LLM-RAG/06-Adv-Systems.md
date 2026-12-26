@@ -34,7 +34,6 @@ P3 -->|Goal| G2["Flexibility & Scalability"]
 
 ```
 
-
 **RAG System**
 
 - subtypes ⟶ {Naïve, Advanced, Modular}
@@ -65,7 +64,6 @@ P3 -->|Goal| G2["Flexibility & Scalability"]
 
 
 ---
-
 
 ## 1. Naïve
 **Limitations**

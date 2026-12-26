@@ -18,7 +18,7 @@ word_count: 4612
 
         - The `Binomial Theorem` provides a formula for expanding powers of a `binomial expression`.
 
-            - A `binomial expression` is an algebraic expression that contains exactly `two terms` joined by either addition or subtraction. The word "binomial" is derived from the Latin roots "bi-" and "nomial" (meaning terms). 
+            - A `binomial expression` is an algebraic expression that contains exactly `two terms` joined by either addition or subtraction. The word "binomial" is derived from the Latin roots "bi-" and "nomial" (meaning terms).
 
                 - The term `"nomial"` comes from the Latin word `"nomen"`, which means `"name"`.
 
@@ -28,7 +28,6 @@ word_count: 4612
 `Pooled standard error`
 
 `Method`: a structured approach, algorithm, or technique used to analyze, model, or interpret data.
-
 
 ## Textbook
 
@@ -68,19 +67,15 @@ word_count: 4612
 
 - `Bayes information criterion (BIC)`: See information criterion.
 
-
 - `BIC`: See information criterion.
 
 - `Binary variable`: A variable that is either 0 or 1. A binary variable is used to indicate a binary outcome. For example, X is a binary (or indicator, or dummy) variable for a person’s sex if X = 1 if the person is female and X = 0 if the person is male.
-
-
 
 - `Bonferroni test`: A way to test a joint hypothesis by testing the component individual hypotheses one at a time, using an adjusted critical value that accounts for the multiple hypotheses being tested.
 
 - `Break date`: The date of a discrete change in population time series regression coefficient(s).
 
 - `Causal inference`: Tests, confidence intervals, and/or estimation of a causal effect.
-
 
 - `Chow test`: A test for a break in a time series regression at a known break date.
 
@@ -150,11 +145,9 @@ word_count: 4612
 
 - `ESS`: See explained sum of squares (ESS).
 
-
 - `Exact identification`: When the number of instrumental variables equals the number of endogenous regressors.
 
 - `Exogenous variable`: A variable that is uncorrelated with the regression error term.
-
 
 - `Explained sum of squares (ESS)`: The sum of squared deviations of the predicted values of Yᵢ from their average.
 
@@ -241,7 +234,6 @@ word_count: 4612
 - `Included endogenous variables`: Regressors that are correlated with the error term (usually in the context of instrumental variable regression).
 
 - `Included exogenous variables`: Regressors that are uncorrelated with the error term (usually in the context of instrumental variable regression).
-
 
 - `Indicator variable`: See *binary variable*.
 
@@ -381,7 +373,7 @@ word_count: 4612
 
 - `Price elasticity of demand`: The percentage change in the quantity demanded resulting from a 1% increase in price.
 
-- `Principal components`: The linear combinations of a set of standardized variables for which the $j$th linear combination maximizes its variance, subject to being uncorrelated with the previous $j − 1$ linear combinations. 
+- `Principal components`: The linear combinations of a set of standardized variables for which the $j$th linear combination maximizes its variance, subject to being uncorrelated with the previous $j − 1$ linear combinations.
 
 - `Probit regression`: A nonlinear regression model for a binary dependent variable in which the population regression function is modeled using the cumulative standard normal distribution function.
 
@@ -451,7 +443,6 @@ word_count: 4612
 
 - `Standardized predictive regression model`: A special case of the linear multiple regression model in which the regressors are standardized and the dependent variable is demeaned so that it has mean 0.
 
-
 - `Stationarity`: When the joint distribution of a time series variable and its lagged values does not change over time.
 
 - `Statistically insignificant`: The null hypothesis (typically, that a regression coefficient is 0) cannot be rejected at a given significance level.
@@ -477,7 +468,6 @@ word_count: 4612
 - `TSLS`: See *two stage least squares*.
 
 - `TSS`: See *total sum of squares (TSS)*.
-
 
 - `Two stage least squares (TSLS)`: An instrumental variable estimator, described in Key Concept 12.2.
 
