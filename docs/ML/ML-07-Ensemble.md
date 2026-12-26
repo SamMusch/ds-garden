@@ -35,7 +35,7 @@ Quick Review
 
 
 !!! sam
-    Ensembling methods:
+    **Ensembling methods**:
 
     - **Parallel**: Train models in parallel on different subsets of the data. `Min variance.`
 
@@ -58,7 +58,7 @@ Quick Review
     - **Stacking**: Train diverse base models in parallel, then combine predictions with a meta-model trained on their outputs.
 
 
-## Parallel Methods
+## Methods | Parallel
 
 ### Bagging and Pasting
 
@@ -196,7 +196,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
     **Extremely randomized trees** also uses random thresholds for each feature when splitting
 
 
-## Sequential Methods (Boosting)
+## Methods | Sequential (Boosting)
 
 !!! sam
     **Boosting Process**
@@ -366,7 +366,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
     - `early_stopping_rounds`
 
 
-## Stacking
+## Methods | Stacking
 !!! sam
     Instead of using trivial functions (such as hard voting) to aggregate the predictions of all predictors in an ensemble, why don’t we train a model to perform this aggregation?
 
