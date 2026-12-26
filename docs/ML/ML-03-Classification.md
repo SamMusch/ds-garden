@@ -50,8 +50,7 @@ word_count: 1654
 
     - **Ordered Logit**: Multiple _ordered_ classes.
 
-
-    $probability(x) \: = \: \frac{1}{e^(-1 \: * \: regression \: model)}$
+    $P(Y = 1 \mid X) = \frac{1}{1 + e^{-(\beta_0 + \beta_1 X)}}$
 
     [Image | Logistic Regression Sigmoid Curve](https://images.prismic.io/encord/434cb8dd-bf4d-4b00-95b6-12fda6d97dc7_Logistic+Regression.png?auto=compress%2Cformat&fit=max)
 
@@ -80,12 +79,12 @@ word_count: 1654
 
 ### DT Purity
 
-When deciding how to split a node, decision tree algorithms use measures like **Gini Impurity** or **Entropy** to assess how "pure" the resulting child nodes are.
+To decide how to split a node, algorithms maximize the "purity" of the resulting child nodes.
 
-| **Measure**      | **Range (Binary Setting)** | **Calculation**                  | **Characteristics**                                                                                  |
-|------------------|----------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Gini Impurity**| 0 (pure) to 0.5 (impure)  | Uses squares of class probabilities | - Slightly faster to compute<br>- Tends to isolate the most frequent class                          |
-| **Entropy**      | 0 (pure) to 0.5 (impure)  | Uses logs of class probabilities    | - Tends to produce more balanced splits                                                              |
+| Measure           | Range (Binary Setting)   | Calculation                                        | Characteristics                                                            |
+| ----------------- | ------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------- |
+| **Gini Impurity** | 0 (pure) to 0.5 (impure) | Uses squares of class probabilities: `1 - Σ pᵢ²`   | - Slightly faster to compute<br>- Tends to isolate the most frequent class |
+| **Entropy**       | 0 (pure) to 1 (impure)   | Uses logs of class probabilities: `-Σ pᵢ log₂(pᵢ)` | - Tends to produce slightly more balanced splits                           |
 
 
 

@@ -52,7 +52,7 @@ DL Resources
 
     2. **If nonstationary**, use differencing or other transformations.
 
-    3. Identify the number of days to use for ARMA using ACF, PACF, EACF.
+    3. Identify the orders $p$ and $q$ for ARMA using ACF, PACF, EACF.
 
     4. **Estimate model parameters**.
 
@@ -499,7 +499,7 @@ data = data.reshape((data.shape[0]*data.shape[1], data.shape[2]))
 
 # "When we run this function on the entire training dataset, we transform 159 samples into 1,100"
 # Since the last 6 days in this dataset don’t have a complete output window, we can only use: 
-# 1113−7+1 = 1100
+# 1113 − 7 - 7 + 1 = 1100
 
 def to_supervised(train, n_input, n_out=7):
 ```

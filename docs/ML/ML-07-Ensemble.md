@@ -182,7 +182,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
 
         - Less interpretable than a single tree
 
-        - Can still overfit if trees too deep / too many
+        - Can still overfit if trees too deep
 
 === "Hyperparameters"
 
@@ -204,7 +204,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
 
     - Data: Different random sample
 
-    - Features: For each tree, selects best feature to split on from a random subset of features.
+    - Features: For each split, selects best feature to split on from a random subset of features.
 
     **Extremely randomized trees** also uses random thresholds for each feature when splitting
 
@@ -216,7 +216,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
 
     1. Train model (weak learner)
 
-    2. Get residuals
+    2. Find the model's errors (AdaBoost: reweight misclassified instances; Gradient Boosting: compute residuals)
 
     3. Train next model\* (see next card)
 
@@ -238,7 +238,7 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
 
     1. Train model (weak learner)
 
-    2. Get residuals
+    2. Compute weighted error rate ⟶ increase weights of misclassified *instances*
 
     3. Train next model (with increases weight of misclassified *instances*.)
 

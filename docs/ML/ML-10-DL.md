@@ -46,7 +46,7 @@ Key terms:
 Steps:
 
 1. TLU computes **weighted sum** of inputs (IN & input weight). (Becomes `x-axis` value)  
-    $z = w_1 x_1 + w_n x_n = X^T w$
+    $z = w_1 x_1 + ... + w_n x_n = X^T w$
     
 2. TLU applies a **step function** to this sum. (Becomes `y-axis` value.)  
     $h_w(x) = step(z), where z=X^T w$
@@ -184,17 +184,21 @@ Pg 323 | [Paper by Leslie Smith](https://arxiv.org/abs/1803.09820)
 ### Why not just add more layers?
 
 !!! sam
+    **Root cause**: Backprop _multiplies_ gradients layer-by-layer from later layers → early layers, so small factors compound toward 0 and large ones blow up
 
-    - **Vanishing gradient**: First layers not nearly as impacted as later stages because much large variance in later stages
+    **Problems**
 
-        - **ReLU**: A change in the slope from one neuron to the next will have the same impact on each resulting layer
+    - **Vanishing gradient**: Gradients shrink ⟶ early layers barely learn
 
-        - Problem of Relu - Change of zero will lead to the resulting neuron dying out though
+    - **Exploding gradient**: Gradients grow ⟶ training becomes unstable
 
-        - Alternative - Leaky ReLU - very small instead of 0
 
-        - Alternative - Parametric ReLU - can adjust slope for the "below 0" section
+    **Fixes**
 
-        - **Batch normalization**: Makes sure that the changing distribution of prev layer's inputs aren't impacting us
+    - **ReLU**: Slope is 1 for positive inputs, so it doesn't shrink gradients the way sigmoid does. Negative inputs have slope 0, so neurons can "die".
 
-        - **Gradient clipping** (for grad explosion): set a threshold that gradients can't go above/below
+        - **Alternatives**: Leaky ReLU, Parametric ReLU
+
+    - **Batch normalization**: Makes sure that the changing distribution of prev layer's inputs aren't impacting us
+
+    - **Gradient clipping** (for grad explosion): set a threshold that gradients can't go above/below
