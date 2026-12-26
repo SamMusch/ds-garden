@@ -1,19 +1,10 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2026-01-15 02:16:22 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2026-01-15 02:16:22 +0000
 kMDItemFSFinderFlags: '0'
-kMDItemUserModifiedDate: (
-kMDItemUserModifiedUserHandle: (
 published: true
 reading_time: 2.6
 source_file: 04-GENERATING.md

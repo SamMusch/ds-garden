@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-12-26 19:10:38 +0000
+kMDItemContentModificationDate: 2026-12-26 19:21:43 +0000
+kMDItemDateAdded: 2026-12-26 19:18:46 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.1
+source_file: ML-05-SVM.md
+tags: null
+word_count: 223
 ---
 
 Summary from jakevdp [here](https://github.com/jakevdp/PythonDataScienceHandbook/blob/master/notebooks_v1/05.07-Support-Vector-Machines.ipynb):`

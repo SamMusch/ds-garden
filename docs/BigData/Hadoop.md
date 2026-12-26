@@ -1,19 +1,10 @@
 ---
-'"https://chatgpt.com/backend-api/estuary/content?id': file_000000006a9061f5a489358a52fcac8e&ts=488993&p=fs&cid=1&sig=d158c19abebd21b1f6867752c913d4a83db2e97d968e7b3816b682a758f3f72d&v=0",
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-10-13 17:58:20 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:25 +0000
 kMDItemDateAdded: 2025-12-23 20:20:53 +0000
 kMDItemFSFinderFlags: '0'
-kMDItemWhereFroms: (
 published: true
 reading_time: 1.6
 source_file: Hadoop.md

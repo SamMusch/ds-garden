@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:30:18 +0000
+kMDItemContentModificationDate: 2026-12-26 18:25:26 +0000
+kMDItemDateAdded: 2026-10-03 19:34:30 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.6
+source_file: Over-Under-Fitting.md
+tags: null
+word_count: 329
 ---
 
 A model **overfits** when it learns the noise in its training data and fails to generalize. It **underfits** when it's too simple to capture the real pattern.

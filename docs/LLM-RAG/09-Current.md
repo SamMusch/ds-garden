@@ -1,13 +1,6 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-12-11 17:44:41 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2025-12-11 18:50:38 +0000

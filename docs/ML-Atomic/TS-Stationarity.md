@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:33:06 +0000
+kMDItemContentModificationDate: 2026-12-26 18:27:40 +0000
+kMDItemDateAdded: 2026-10-03 19:34:40 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.4
+source_file: TS-Stationarity.md
+tags: null
+word_count: 284
 ---
 
 A time series is (weakly) **stationary** when its statistical properties don't change over time:

@@ -1,19 +1,10 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-01-03 03:17:54 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2026-03-20 21:42:07 +0000
 kMDItemFSFinderFlags: '0'
-kMDItemUserModifiedDate: (
-kMDItemUserModifiedUserHandle: (
 published: true
 reading_time: 4.0
 source_file: Statistics-Taxonomy.md

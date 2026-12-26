@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-12-26 20:01:53 +0000
+kMDItemContentModificationDate: 2026-12-26 20:08:59 +0000
+kMDItemDateAdded: 2026-12-26 20:01:53 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.1
+source_file: DL-Architectures.md
+tags: null
+word_count: 220
 ---
 
 For NN architectures:

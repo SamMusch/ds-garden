@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:33:27 +0000
+kMDItemContentModificationDate: 2026-12-26 18:26:52 +0000
+kMDItemDateAdded: 2026-10-03 19:34:37 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.4
+source_file: TS-Forecasting-Methods.md
+tags: null
+word_count: 277
 ---
 
 Classical methods, from simplest to most complex. Always compare a model against the **naive** baselines first.

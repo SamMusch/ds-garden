@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:29:35 +0000
+kMDItemContentModificationDate: 2026-12-26 19:55:47 +0000
+kMDItemDateAdded: 2026-10-03 19:30:03 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.2
+source_file: Regularization.md
+tags: null
+word_count: 245
 ---
 
 One remedy for overfitting (see [[Over-Under-Fitting]]).

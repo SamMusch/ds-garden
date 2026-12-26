@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:32:37 +0000
+kMDItemContentModificationDate: 2026-12-26 18:25:44 +0000
+kMDItemDateAdded: 2026-10-03 19:34:34 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 0.9
+source_file: Random-Subspaces-Patches.md
+tags: null
+word_count: 179
 ---
 
 Bagging-style ensembles train the same algorithm on different random samples of the training set. Each predictor's sample can randomize the **rows** (instances), the **columns** (features), or both. The named strategies are the combinations:

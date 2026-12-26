@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:33:52 +0000
+kMDItemContentModificationDate: 2026-12-26 18:27:52 +0000
+kMDItemDateAdded: 2026-10-03 19:34:43 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.5
+source_file: TS-Windowing.md
+tags: null
+word_count: 304
 ---
 
 Windowing turns a time series into a supervised-learning dataset: each sample pairs an **input window** of past time steps with a **label window** of future time steps.

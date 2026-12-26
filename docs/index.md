@@ -46,27 +46,27 @@
 **ML/**
 
   - [ML-01](ML/ML-01/) — 4.2 min
-  - [ML-03-Classification](ML/ML-03-Classification/) — 8.3 min
-  - [ML-04-Regression](ML/ML-04-Regression/) — 1.2 min
-  - [ML-05-SVM](ML/ML-05-SVM/)
-  - [ML-07-Ensemble](ML/ML-07-Ensemble/) — 3.1 min
-  - [ML-10-DL](ML/ML-10-DL/) — 5.7 min
+  - [ML-03-Classification](ML/ML-03-Classification/) — 7.6 min
+  - [ML-04-Regression](ML/ML-04-Regression/) — 0.7 min
+  - [ML-05-SVM](ML/ML-05-SVM/) — 1.1 min
+  - [ML-07-Ensemble](ML/ML-07-Ensemble/) — 5.6 min
+  - [ML-10-DL](ML/ML-10-DL/) — 4.6 min
   - [_ML-MOC](ML/ML-MOC/) — 0.3 min
-  - [ML-TS](ML/ML-TS/) — 15.7 min
+  - [ML-TS](ML/ML-TS/) — 14.7 min
 
 **ML-Atomic/**
 
-  - [DL-Activation-Functions](ML-Atomic/DL-Activation-Functions/)
-  - [DL-Architectures](ML-Atomic/DL-Architectures/)
-  - [DL-Output-Layer-Loss](ML-Atomic/DL-Output-Layer-Loss/)
-  - [DL-Vanishing-Gradients](ML-Atomic/DL-Vanishing-Gradients/)
-  - [Lift](ML-Atomic/Lift/)
-  - [Over-Under-Fitting](ML-Atomic/Over-Under-Fitting/)
-  - [Random-Subspaces-Patches](ML-Atomic/Random-Subspaces-Patches/)
-  - [Regularization](ML-Atomic/Regularization/)
-  - [TS-Forecasting-Methods](ML-Atomic/TS-Forecasting-Methods/)
-  - [TS-Stationarity](ML-Atomic/TS-Stationarity/)
-  - [TS-Windowing](ML-Atomic/TS-Windowing/)
+  - [DL-Activation-Functions](ML-Atomic/DL-Activation-Functions/) — 1.2 min
+  - [DL-Architectures](ML-Atomic/DL-Architectures/) — 1.1 min
+  - [DL-Output-Layer-Loss](ML-Atomic/DL-Output-Layer-Loss/) — 1.1 min
+  - [DL-Vanishing-Gradients](ML-Atomic/DL-Vanishing-Gradients/) — 1.5 min
+  - [Lift](ML-Atomic/Lift/) — 1.3 min
+  - [Over-Under-Fitting](ML-Atomic/Over-Under-Fitting/) — 1.6 min
+  - [Random-Subspaces-Patches](ML-Atomic/Random-Subspaces-Patches/) — 0.9 min
+  - [Regularization](ML-Atomic/Regularization/) — 1.2 min
+  - [TS-Forecasting-Methods](ML-Atomic/TS-Forecasting-Methods/) — 1.4 min
+  - [TS-Stationarity](ML-Atomic/TS-Stationarity/) — 1.4 min
+  - [TS-Windowing](ML-Atomic/TS-Windowing/) — 1.5 min
 
 **Statistics/**
 

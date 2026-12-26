@@ -1,19 +1,10 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-01-20 18:42:56 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:25 +0000
 kMDItemDateAdded: 2025-05-19 18:46:54 +0000
 kMDItemFSFinderFlags: '0'
-kMDItemUserModifiedDate: (
-kMDItemUserModifiedUserHandle: (
 published: true
 reading_time: 1.6
 source_file: Bayesian-Networks.md

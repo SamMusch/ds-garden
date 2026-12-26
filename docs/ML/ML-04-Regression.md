@@ -1,22 +1,15 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-10-07 22:23:24 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:24 +0000
 kMDItemDateAdded: 2025-10-07 22:23:24 +0000
 kMDItemFSFinderFlags: '0'
 published: true
-reading_time: 1.2
+reading_time: 0.7
 source_file: ML-04-Regression.md
 tags: null
-word_count: 239
+word_count: 133
 ---
 
 !!! sam

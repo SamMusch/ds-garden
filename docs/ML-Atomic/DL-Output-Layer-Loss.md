@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-12-26 19:55:47 +0000
+kMDItemContentModificationDate: 2026-12-26 20:11:15 +0000
+kMDItemDateAdded: 2026-12-26 19:55:47 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.1
+source_file: DL-Output-Layer-Loss.md
+tags: null
+word_count: 221
 ---
 
 A neural net's task determines its output layer and loss. This holds for any architecture (MLP, CNN, RNN, transformer); only the hidden layers differ.

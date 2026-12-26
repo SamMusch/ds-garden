@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-12-26 20:01:53 +0000
+kMDItemContentModificationDate: 2026-12-26 20:05:31 +0000
+kMDItemDateAdded: 2026-12-26 20:01:53 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.2
+source_file: DL-Activation-Functions.md
+tags: null
+word_count: 249
 ---
 
 An activation function is applied to each neuron's weighted sum. It must be **nonlinear** in the hidden layers, or else adding layers adds no modeling power.

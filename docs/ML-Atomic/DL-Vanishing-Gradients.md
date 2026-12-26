@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:30:39 +0000
+kMDItemContentModificationDate: 2026-12-26 19:55:47 +0000
+kMDItemDateAdded: 2026-10-03 19:34:45 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.5
+source_file: DL-Vanishing-Gradients.md
+tags: null
+word_count: 294
 ---
 
 Gradients shrink as backpropagation moves toward the lower layers, the ones closest to the input (or back through earlier time steps in an RNN). The early layers' weights barely change, so training stalls or settles on a poor solution.

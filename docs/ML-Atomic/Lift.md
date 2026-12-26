@@ -1,5 +1,15 @@
 ---
+Topology: null
+ai_abstract: null
+kMDItemContentCreationDate: 2026-10-03 19:31:05 +0000
+kMDItemContentModificationDate: 2026-10-03 20:19:29 +0000
+kMDItemDateAdded: 2026-10-03 19:34:48 +0000
+kMDItemFSFinderFlags: '0'
 published: true
+reading_time: 1.3
+source_file: Lift.md
+tags: null
+word_count: 268
 ---
 
 Lift measures how much better a model's ranking is than random selection, at a given depth of the ranked list.

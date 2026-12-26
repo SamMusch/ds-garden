@@ -1,13 +1,6 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-01-03 22:11:54 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2026-03-20 21:42:04 +0000
@@ -16,7 +9,7 @@ published: true
 reading_time: 23.1
 source_file: Stats-Glossary.md
 tags: null
-word_count: 4618
+word_count: 4612
 ---
 
 - `Binomial distribution`: discrete probability distribution that describes the number of successes in a fixed number of independent Bernoulli trials, each with the same probability of success.

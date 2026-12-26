@@ -1,29 +1,14 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
-ai*abstract: null
-ai*key*terms: []
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2026-01-06 18:13:12 +0000
-kMDItemContentCreationDate*Ranking: 2025-10-07 00:00:00 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2026-01-06 18:13:12 +0000
-kMDItemDisplayNameWithExtensions: 00-RAG-Ontology.md
 kMDItemFSFinderFlags: '0'
-kMDItemInterestingDate*Ranking: 2025-10-11 00:00:00 +0000
 published: true
-reading*time: 1.1
 reading_time: 2.2
-source*file: 00-RAG-Ontology.md
 source_file: 01-RAG-Intro.md
 tags: null
-word*count: 211
 word_count: 434
 ---
 

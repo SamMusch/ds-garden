@@ -1,11 +1,6 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
 author:
 
 - '[[Brenda Jin]]'
@@ -13,11 +8,9 @@ author:
 - '[[Saurabh Sahni]]'
 
 - '[[Amir Shevat]]'
-children: 0
 description: Chapter 1. What’s an API? “What’s an API?” When a new programmer asks
   this question, they typically get the answer, “an application programming interface.”
   But APIs are so much more than their...
-grandchildren: 0
 kMDItemContentCreationDate: 2026-01-06 18:13:12 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:25 +0000
 kMDItemDateAdded: 2026-01-06 18:13:12 +0000

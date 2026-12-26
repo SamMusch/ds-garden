@@ -1,19 +1,10 @@
 ---
-Function: null
-Objective: null
-Quality: null
-QualityComment: null
-ReviewFreq: null
+Topology: null
 ai_abstract: null
-ai_key_terms: []
-children: 0
-grandchildren: 0
 kMDItemContentCreationDate: 2025-10-11 15:57:58 +0000
 kMDItemContentModificationDate: 2026-04-04 18:16:23 +0000
 kMDItemDateAdded: 2025-10-11 15:57:58 +0000
 kMDItemFSFinderFlags: '0'
-kMDItemUserCreatedDate: (
-kMDItemUserCreatedUserHandle: (
 published: true
 reading_time: 2.2
 source_file: 07-RAG-Ops.md
