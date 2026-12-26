@@ -53,7 +53,7 @@ Model types
 
 - **Mixed Membership Model:** Refers to a specific type of probabilistic model that explicitly allows for the simultaneous presence of **multiple categories** in each data point. In the context of topic modeling, mixed membership models acknowledge that documents may be associated with more than one topic.
 
-Most popular algorithms (via ChatGPT):
+Most popular algorithms:
 
 1. **Latent Dirichlet Allocation (LDA):** Assumes each document is a mix of topics and that each topic is a mix of words. The goal is to uncover these latent topics and their distribution in documents.
 

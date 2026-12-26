@@ -27,7 +27,7 @@ Anomaly vs Outlier
 
 - **Outlier**: same generating process (get rid of for modeling)
 
-## ChatGPT's Taxonomy
+## Taxonomy
 
 !!! sam
     Anomaly Detection can be categorized using various criteria based on data characteristics, methods used, or application domains. 

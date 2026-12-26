@@ -25,8 +25,6 @@ DL Resources
 
 - [Book: Time Series Analysis With Applications in R](https://mybiostats.wordpress.com/wp-content/uploads/2015/03/time-series-analysis-with-applications-in-r-cryer-and-chan.pdf)
 
-
-
 # Univariate
 
 ### 1. Intro
@@ -73,7 +71,6 @@ DL Resources
     - *white noise*: no correlation
 
 
-
 !!! sam
 
     1. **Stationarity**
@@ -81,14 +78,13 @@ DL Resources
         - **Definition**: Constant mean, constant variance, and autocovariance depends only on lag.  
 
         - **Check**: Plot data, use ADF test, consider differencing if nonstationary.
-    <br>
 
     1. **Autocorrelation Functions**  
 
         - **ACF**: Helps identify MA processes (autocorrelations that cut off abruptly often indicate MA).  
 
         - **PACF**: Helps identify AR processes (partial autocorrelations that cut off abruptly often indicate AR).
-    <br>
+
 
     1. **Model Families**  
 
@@ -101,7 +97,6 @@ DL Resources
         - **ARIMA(p, d, q)**: Adds differencing for nonstationary data.  
 
         - **SARIMA**: Adds seasonal components.
-    <br>
 
     1. **Model Selection**  
 
@@ -110,7 +105,6 @@ DL Resources
         - **AIC/BIC**: Compare candidate models; lower is better.  
 
         - Residual checks to ensure white-noise residuals.
-    <br>
 
     1. **Forecasting**  
 
@@ -121,7 +115,6 @@ DL Resources
         - **Exponential Smoothing**: Heavier weight on recent observations.  
 
         - **ARIMA-based**: Incorporates AR/MA terms and differencing.
-    <br>
 
     1. **Trends & Seasonality**  
 
@@ -289,11 +282,6 @@ See [[TS-Forecasting-Methods]].
         - **Residual Analysis**: Check whether residuals are white noise. If not, the trend model might be inadequate.
 
 
-
-
-
-
-
 # Ebook
 
 #### 02. Taxonomy
@@ -305,6 +293,7 @@ See [[TS-Forecasting-Methods]].
         - **Inputs**: Historical data provided to the model in order to make a single forecast.
 
         - **Outputs**: Forecast for a future time step beyond the data provided as input.
+
     <br>
 
     1. **Endogenous vs. Exogenous** (Influencing each other?)
@@ -312,6 +301,7 @@ See [[TS-Forecasting-Methods]].
         - **Endogenous**: Input variables that *are* influenced by other variables in the system and on which the output variable depends.  
 
         - **Exogenous**: Input variables that *are not* influenced by other variables in the system and on which the output variable depends.
+
     <br>
 
     1. **Unstructured vs. Structured** (Time-dep patterns?)
@@ -319,6 +309,7 @@ See [[TS-Forecasting-Methods]].
         - **Unstructured**: No obvious systematic time-dependent pattern in a time series variable.  
 
         - **Structured**: Systematic time-dependent patterns in a time series variable (e.g. trend and/or seasonality).
+
     <br>
 
     1. **Univariate vs. Multivariate**
@@ -326,6 +317,7 @@ See [[TS-Forecasting-Methods]].
         - Uni and Multi **Inputs**: 1+ input variables measured over time.
 
         - Uni and Multi **Outputs**: 1+ output variables to be predicted.
+
     <br>
 
     1. **Single-step vs. Multi-step**
@@ -333,6 +325,7 @@ See [[TS-Forecasting-Methods]].
         - **One-step**: Forecast the next time step.
 
         - **Multi-step**: Forecast more than one future time steps.
+
     <br>
 
     1. **Static vs. Dynamic** (Streaming?)
@@ -340,6 +333,7 @@ See [[TS-Forecasting-Methods]].
         - **Static**: Model is fit once and used to make predictions.
 
         - **Dynamic**: Model is fit on newly available data prior to each prediction.
+
     <br>
 
     1. **Contiguous vs. Discontiguous** (Time uniform?)
@@ -534,11 +528,6 @@ See [[TS-Forecasting-Methods]].
 
 ### Encoder-Decoder LSTM With Multivariate Input
 
-
-
-
-
-
 # Geron Video-Series
 
 - [Udacity: Time Series Forecasting w TensorFlow (Free)](https://learn.udacity.com/courses/ud187)
@@ -694,7 +683,7 @@ Huber Loss for training: Good for optimizing MAE
 
 Early Stopping Callback:
 
-- Patience = 10  ---> Interupts training when validation doesn't improve for 10 consecutive epochs
+- Patience = 10  ⟶ Interupts training when validation doesn't improve for 10 consecutive epochs
 
 - This allows us to set epochs = 500 because early stopping will happen way sooner
 

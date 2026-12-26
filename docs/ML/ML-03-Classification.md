@@ -124,8 +124,6 @@ Cost-Benefit Approach
 
 ### Model Evaluation Techniques
 
-[ChatGPT](https://chatgpt.com/share/435a9d82-0d85-4b76-bbec-5b73391dc0f6): Key "curves" and model evaluation techniques commonly used in classification:
-
 `Scope`
 
 - **Within**: Evaluate a single model (diagnose overfitting, threshold tuning, and class imbalance)
