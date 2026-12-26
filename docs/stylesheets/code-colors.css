@@ -1,0 +1,24 @@
+/* --- Code block colors ---
+   Matches the Obsidian "Things" theme's light palette (One Light).
+   Material picks these variables up for every highlighted language. */
+.md-typeset .highlight {
+  --md-code-hl-name-color: #3d74f6;        /* variables, function calls */
+  --md-code-hl-function-color: #3d74f6;    /* def names, imported modules */
+  --md-code-hl-constant-color: #3d74f6;    /* built-ins such as print */
+  --md-code-hl-keyword-color: #a625a4;     /* import, def, as */
+  --md-code-hl-string-color: #4ea24c;
+  --md-code-hl-number-color: #986800;
+  --md-code-hl-operator-color: #0084bc;
+  --md-code-hl-punctuation-color: #383a42;
+  --sam-code-attr: #e75545;                /* .fit, .best_params_ */
+}
+
+/* True / False / None: Material treats these as plain names */
+.md-typeset .highlight .kc {
+  color: var(--md-code-hl-keyword-color);
+}
+
+/* Attributes after a dot, marked by javascripts/code-attrs.js */
+.md-typeset .highlight .sam-attr {
+  color: var(--sam-code-attr);
+}
