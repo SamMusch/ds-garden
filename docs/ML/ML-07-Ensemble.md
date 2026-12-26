@@ -75,6 +75,8 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
 
 - These are *sampling strategies*, not actual algorithms.
 
+- To sample features too, see [[Random-Subspaces-Patches]].
+
 === "What it does"
 
     - Train multiple copies of the same model on different random subsets of the training data, then aggregate predictions.
@@ -110,12 +112,6 @@ Bagging = row sampling **with replacement**; Pasting = **without replacement**.
         - Pasting ⟶ less diversity
 
         - Feature sampling (subspaces/patches) ⟶ even more diversity ⟶ further ↓ variance, slight ↑ bias
-
-    - Feature sampling variants:
-
-        - Random Subspaces ⟶ sample features only
-
-        - Random Patches ⟶ sample rows + features (useful for high-dimensional data)
 
     - Extra:
 

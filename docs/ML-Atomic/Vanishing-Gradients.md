@@ -2,10 +2,6 @@
 published: true
 ---
 
-Vanishing gradients are covered in both [ML-10-DL](ML-10-DL) and [ML-TS > Things to be aware of](ML-TS#Things%20to%20be%20aware%20of).
-
----
-
 Gradients shrink as backpropagation moves toward the lower layers (or back through earlier time steps in an RNN). The early layers' weights barely change, so training stalls or settles on a poor solution.
 
 Weight update: $w \leftarrow w - \eta \cdot \frac{\partial L}{\partial w}$. A tiny gradient means a tiny update.

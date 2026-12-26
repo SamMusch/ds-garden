@@ -2,10 +2,6 @@
 published: true
 ---
 
-Over/underfitting remedies appear in [ML-01 > Algorithm Issues](ML-01#Algorithm%20Issues), [ML-04-Regression](ML-04-Regression), [ML-07-Ensemble > The Bias/Variance Trade-off](ML-07-Ensemble#The%20Bias/Variance%20Trade-off), and [ML-10-DL > Tips for training NN](ML-10-DL#Tips%20for%20training%20NN).
-
----
-
 A model **overfits** when it learns the noise in its training data and fails to generalize. It **underfits** when it's too simple to capture the real pattern.
 
 ### Bias/variance

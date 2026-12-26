@@ -29,8 +29,6 @@ DL Resources
 
 # Univariate
 
-- [ChatGPT for cleaning this note doc](https://chatgpt.com/share/67cdcb8b-2818-8000-978e-1ad36398337a)
- 
 ### 1. Intro
 
 | Ch  | Topic  | Topic                                                                                  |
@@ -67,8 +65,6 @@ DL Resources
     - **Mean**: Average value over time.
 
     - **Covariance & Correlation**: Measure how two time points move together.
-
-    - **Stationarity**: Means, variances, and autocovariances do not change over time.
 
     **Forecasting**: when consecutive observations are **not** independent. 
 
@@ -136,20 +132,12 @@ DL Resources
 
 ## 3. **Stationary vs. Nonstationary**
 
+See [[TS-Stationarity]].
+
 !!! sam
     **Stochastic Process**: A sequence of RVs indexed by time.
 
     - **Sample Path**: One particular realization of that stochastic process.
-
-    - **Stationarity**:
-
-        - Constant mean over time.
-
-        - Constant variance.
-
-        - Constant autocovariance (depends only on the lag).
-
-        - No inherent seasonality.
 
     **Why Stationarity?**  
     With only one observed path, stationarity lets us make reliable inferences about the underlying process from that single path.
@@ -272,28 +260,7 @@ DL Resources
 
 ## 6. **Forecasting Methods**
 
-!!! sam
-
-    1. **Naive**  
-
-        - Forecast is simply the last observed value.
-
-    2. **Average**  
-
-        - Forecast is the mean of recent or all observed values.
-
-    3. **Exponential Smoothing**  
-
-        - Weighted average of past observations where weights decay exponentially.
-
-    4. **ARIMA-based Forecasts**  
-
-        - Use the fitted ARIMA model to predict future values, taking into account AR/MA terms and differencing.
-
-    **Example**:  
-
-    - **Simple Exponential Smoothing** $\approx$ ARIMA$(0,1,1)$ under some parameter relationships.  
-
+See [[TS-Forecasting-Methods]].
 
 ---
 
@@ -384,20 +351,7 @@ DL Resources
 
 #### 04. Windows
 
-!!! sam
-    Sliding window: Take all columns in the dataset (including target variable) and take the **lag**.
-
-    Parameters for the **lag**:
-
-    - **Input Width**: Number of time steps
-
-    - **Offset**: "1" if just using the values from previous time step
-
-    - Total width: Input Width + Offset
-
-    - **Label width**: How many timesteps in the future
-
-
+See [[TS-Windowing]].
 
 #### 06. Data Transform
 
@@ -537,7 +491,7 @@ def build_model(train, n_input):
 ```
 
 !!! sam
-    **walk-forward validation**
+    **walk-forward validation** (aka roll-forward partitioning)
 
     **What is it?**
 
@@ -551,6 +505,8 @@ def build_model(train, n_input):
 
     - After making a prediction, the model gets the **actual observed values** from that week and adds them to the dataset before predicting the following week.
 
+
+See [[TS-Forecasting-Methods]].
 
 ### Encoder-Decoder LSTM With Univariate Input
 
@@ -663,7 +619,7 @@ Need to get rid of the following:
 
   - Make sure train-val-test captures this seasonality
 
-Use **roll-forward** partitioning instead of **fixed** partitioning  ([Video](https://learn.udacity.com/courses/ud187/lessons/6d543d5c-6b18-4ecf-9f0f-3fd034acd2cc/concepts/23defc4f-9b23-4335-84e4-6779d3cdd0b0))
+Use **walk-forward validation** (aka **roll-forward** partitioning) instead of **fixed** partitioning. See [[TS-Forecasting-Methods]]. ([Video](https://learn.udacity.com/courses/ud187/lessons/6d543d5c-6b18-4ecf-9f0f-3fd034acd2cc/concepts/23defc4f-9b23-4335-84e4-6779d3cdd0b0))
 
 - Fixed: Normal
 
@@ -704,23 +660,7 @@ diff_moving_avg_plus_smooth_past = smoothed + diff_moving_avg.values
 ---
 ###### 04. Windowing
 
-The main features of the input windows are:
-
-- The width (number of time steps) of the input and label windows.
-
-- The time offset between them.
-
-- Which features are used as inputs, labels, or both.
-
-Example: Take 24 hours and give a prediction 24 hours in the future.
-
-- Input width = 24
-
-- Offset = 24
-
-- Total width = 48
-
-- Label width = 1
+See [[TS-Windowing]].
 
 [Intro to Tensors](https://www.tensorflow.org/guide/tensor)  
 

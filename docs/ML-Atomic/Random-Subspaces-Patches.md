@@ -2,10 +2,6 @@
 published: true
 ---
 
-[ML-07-Ensemble](ML-07-Ensemble): Random Subspaces/Patches are described three times (in the Ensembling methods block, the How-it-works tab, and the Tradeoffs tab).
-
----
-
 Bagging-style ensembles train the same algorithm on different random samples of the training set. Each predictor's sample can randomize the **rows** (instances), the **columns** (features), or both. The named strategies are the combinations:
 
 |                  | **All features**                                        | **Sampled features**  |

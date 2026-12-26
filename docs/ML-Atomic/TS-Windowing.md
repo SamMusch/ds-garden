@@ -2,10 +2,6 @@
 published: true
 ---
 
-[ML-TS](ML-TS): stationarity is defined three times (Cheatsheet "Basics", Cheatsheet #1, §3), forecasting methods are listed twice (Cheatsheet #5, §6), and windowing appears twice (Ebook 04, Géron 04).
-
----
-
 Windowing turns a time series into a supervised-learning dataset: each sample pairs an **input window** of past time steps with a **label window** of future time steps.
 
 ### Parameters

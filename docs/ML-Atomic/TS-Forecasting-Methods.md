@@ -2,10 +2,6 @@
 published: true
 ---
 
-[ML-TS](ML-TS): stationarity is defined three times (Cheatsheet "Basics", Cheatsheet #1, §3), forecasting methods are listed twice (Cheatsheet #5, §6), and windowing appears twice (Ebook 04, Géron 04).
-
----
-
 Classical methods, from simplest to most complex. Always compare a model against the **naive** baselines first.
 
 | Method                         | Forecast                                                                 | Notes                                                                                 |

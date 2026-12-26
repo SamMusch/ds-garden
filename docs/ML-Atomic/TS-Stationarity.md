@@ -2,10 +2,6 @@
 published: true
 ---
 
-[ML-TS](ML-TS): stationarity is defined three times (Cheatsheet "Basics", Cheatsheet #1, §3), forecasting methods are listed twice (Cheatsheet #5, §6), and windowing appears twice (Ebook 04, Géron 04).
-
----
-
 A time series is (weakly) **stationary** when its statistical properties don't change over time:
 
 - Constant **mean** (no trend)
