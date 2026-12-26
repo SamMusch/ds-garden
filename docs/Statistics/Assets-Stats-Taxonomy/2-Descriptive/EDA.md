@@ -20,7 +20,6 @@ word_count: 56
 
 3. **Not at random** (happening for a reason)
 
-
 ### Noise Techniques
 
 **Smoothing**

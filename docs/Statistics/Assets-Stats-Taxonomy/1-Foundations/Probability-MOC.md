@@ -12,9 +12,9 @@ tags: null
 word_count: 586
 ---
 
-This outline aims to build 
+This outline aims to build
 
-- from fundamental principles of probability 
+- from fundamental principles of probability
 
 - to more advanced topics relevant to data science, such as Bayesian methods and sampling theory.
 
@@ -95,6 +95,7 @@ Links
   - How to compute mean and variance for discrete distributions.
 
   - Moment generating functions (brief introduction).
+
 #### Continuous
 
 - Continuous Random Variables

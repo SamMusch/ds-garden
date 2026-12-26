@@ -18,17 +18,16 @@ Resources:
 
 - [Ageron Github Guide](https://github.com/ageron/handson-ml/blob/ac1310a3cc1567ecfb4b798715c804627076775f//math_linear_algebra.ipynb)
 
-
 ## Oreilly Text
 
 ### Overview
-Math is often related to AI via linear algebra. 
+Math is often related to AI via linear algebra.
 
 Linear algebra:
 
 - Branch of **continuous** mathematics
 
-- Involves study of vector space & operations performed in vector space. 
+- Involves study of vector space & operations performed in vector space.
 
 ### Types of Objects
 The basic building blocks of matrices & tensors are the primary data structures for solving, optimizing, and approximating within an ANN.
@@ -43,9 +42,9 @@ The basic building blocks of matrices & tensors are the primary data structures 
 
 - **Tensors**: These store info throughout NNs that allow them to operate.
 
-    - A tensor is a generalized matrix. They have different sizes (ranks), which measure their dimensions. 
+    - A tensor is a generalized matrix. They have different sizes (ranks), which measure their dimensions.
 
-    - Tensors are 3D+ lists. 
+    - Tensors are 3D+ lists.
 
     - Tensors have a unique **transitive** property and form; if a tensor transforms another entity, it too must transform.
 

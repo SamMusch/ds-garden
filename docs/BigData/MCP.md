@@ -43,16 +43,11 @@ MCP *clients* can interact with MCP *servers* running as containers.
 
 - Cursor
 
-
 Build
 
 - *Servers* (to expose your API)
 
 - *Clients* (apps that connect to MCP servers)
-
-
-
-
 
 **Why MCP is important**  
 MCP:
@@ -65,9 +60,8 @@ MCP:
 
 - **scales integrations** across tools, reducing development overhead
 
-
 **Why there’s an MCP Catalog on Docker Hub**  
-Docker’s `MCP Catalog` is a registry of _containerized MCP servers_—each server enables AI agents to interact with a specific API or service (e.g., GitHub, MongoDB, Redis) via MCP. Developers can pull and run these MCP servers in Docker to extend AI workflows securely and consistently. 
+Docker’s `MCP Catalog` is a registry of _containerized MCP servers_—each server enables AI agents to interact with a specific API or service (e.g., GitHub, MongoDB, Redis) via MCP. Developers can pull and run these MCP servers in Docker to extend AI workflows securely and consistently.
 
 **Why it’s significant for developers**
 
@@ -80,27 +74,23 @@ Docker’s `MCP Catalog` is a registry of _containerized MCP servers_—each ser
 **Limitations & risks (contextual caution)**  
 MCP’s power means giving AI access to tools/data. Security issues and misconfigurations can surface, so governance, authentication, and vetted MCP servers matter in real deployments. ([itpro.com](https://www.itpro.com/security/a-malicious-mcp-server-is-silently-stealing-user-emails?utm_source=chatgpt.com "A malicious MCP server is silently stealing user emails"))
 
-
 ---
-
 
 ### TL;DR
 
-`llm_code`: a RAG system that 
+`llm_code`: a RAG system that
 
-- builds and queries an index and 
+- builds and queries an index and
 
 - runs the agent
 
 `MCP`: how I'll expose/consume tools + data sources
 
-
 ### What MCP is
 
-1. You run an **MCP server** that offers “capabilities” (tools/resources/prompts) over a standard protocol. 
+1. You run an **MCP server** that offers “capabilities” (tools/resources/prompts) over a standard protocol.
 
 2. A client app (ChatGPT, Claude Desktop, Codex, your own agent runner) connects as an **MCP client** and calls those capabilities.
-
 
 ### Where MCP fits in `llm_code`
 
@@ -110,15 +100,13 @@ MCP’s power means giving AI access to tools/data. Security issues and misconfi
 
 - You add an MCP layer that exposes tools like:
 
-    - `ask(query)` → runs your RAG query path
+    - `ask(query)` ⟶ runs your RAG query path
 
-    - `index(source)` → runs your indexing pipeline
+    - `index(source)` ⟶ runs your indexing pipeline
 
     - `get_sources()` / `get_trace(id)` etc.
 
 - Result: ChatGPT/Codex/Claude (or any MCP-capable client) can use your system without a bespoke integration each time.
-
-
 
 **Option B — Consume other MCP servers inside `llm_code` (connectors/tools)**
 
@@ -127,7 +115,6 @@ MCP’s power means giving AI access to tools/data. Security issues and misconfi
 - Docker Hub has a growing catalog of MCP servers (Playwright, Neo4j, databases, etc.). ([Docker Hub](https://hub.docker.com/mcp?utm_source=chatgpt.com "Docker MCP Catalog | Discover Secure, Top MCP Servers"))
 
 - Your RAG stays the same; MCP just supplies more tool/data access. ([Model Context Protocol](https://modelcontextprotocol.io/specification/2025-06-18?utm_source=chatgpt.com "Specification"))
-
 
 ### When MCP “replaces” something (and what it replaces)
 

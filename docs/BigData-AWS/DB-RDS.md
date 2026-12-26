@@ -14,7 +14,7 @@ word_count: 53
 
 **Amazon RDS for PostgreSQL**
 
-AWS Console ⟶ Amazon RDS → Create database → Engine: PostgreSQL
+AWS Console ⟶ Amazon RDS ⟶ Create database ⟶ Engine: PostgreSQL
 
 *RDS for PostgreSQL* vs *Aurora PostgreSQL*
 

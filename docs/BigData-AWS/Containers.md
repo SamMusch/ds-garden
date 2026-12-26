@@ -20,7 +20,6 @@ word_count: 198
 
 - [Image](https://i.imgur.com/WmyNIZW.png)
 
-
 !!! sam
     **AWS container services** (not exhaustive)
 
@@ -32,11 +31,11 @@ word_count: 198
 
     **Flow** (containers):
 
-    1. **ECR** → *Store* C's images
+    1. **ECR** ⟶ *Store* C's images
 
-    2. **ECS** → *Orchestrates* which Cs to run & where
+    2. **ECS** ⟶ *Orchestrates* which Cs to run & where
 
-        1. **Fargate** → *Compute* engine that executes containers
+        1. **Fargate** ⟶ *Compute* engine that executes containers
 
 
 ---

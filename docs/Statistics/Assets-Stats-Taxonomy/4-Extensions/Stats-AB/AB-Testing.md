@@ -18,8 +18,6 @@ word_count: 209
 
 - [[Google-AB-Course]]
 
-
-
 ### Design Considerations
 
 !!! sam
@@ -44,8 +42,6 @@ word_count: 209
     - **Number of variables**: Only test 1 variable (see family wise error rate)
 
     - Regression to the mean
-
-
 
 
 ### Metric Considerations

@@ -28,7 +28,7 @@ Resources
 - [O'Reilly - Designing Web APIs](https://www.oreilly.com/library/view/designing-web-apis/9781492026914/ch01.html)
 
 An API: a **contract** that lets systems talk to each other (w/o learning each other's inner working)
-It defines 
+It defines
 
 - *what you can ask for*
 
@@ -37,7 +37,7 @@ It defines
 - *what you get back*
 
 ## PARADIGMS
-An API *paradigm*: 
+An API *paradigm*:
 
 - defines the interface exposing backend data of a service to other applications.
 
@@ -89,8 +89,6 @@ Errors
 - 5XX: server-side errors
   </div>
 </div>
-
-
 
 
 ## SECURITY

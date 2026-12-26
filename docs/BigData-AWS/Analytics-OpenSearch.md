@@ -20,7 +20,6 @@ word_count: 76
 
     - [vector engine](https://aws.amazon.com/opensearch-service/serverless-vector-database/) provides **vector storage** and **search capability**
 
-
 ***Amazon OpenSearch Serverless***
 
 - **is a**: managed *engine*

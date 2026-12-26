@@ -60,7 +60,6 @@ Over time:
 
 - **2024**: *Cortex* (genAI services) embedded into the platform.
 
-
 ## Notes
 ### 1. Purpose
 

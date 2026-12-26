@@ -55,7 +55,6 @@ Resources
     *Bridge network*: a private *network* that exists **only on that server** and allows containers to talk.
 
 
-
 ### Images & Containers
 !!! sam
     **Issue**: dev & prod environments had different versions of libraries & dependencies.

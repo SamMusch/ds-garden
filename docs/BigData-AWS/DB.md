@@ -12,28 +12,28 @@ tags: null
 word_count: 26
 ---
 
-- [[DB-Aurora]] 
+- [[DB-Aurora]]
 
-- [[DB-DynamoDB]] 
+- [[DB-DynamoDB]]
 
-- ElastiCache 
+- ElastiCache
 
-- Keyspaces (for Apache Cassandra) 
+- Keyspaces (for Apache Cassandra)
 
-- MemoryDB 
+- MemoryDB
 
-- Neptune 
+- Neptune
 
-- Relational Database Service 
+- Relational Database Service
 
 - [[DB-RDS]]
 
-    - Db 
+    - Db
 
-    - VMware 
+    - VMware
 
-- Timestream 
+- Timestream
 
-- DocumentDB (with MongoDB compatibility) 
+- DocumentDB (with MongoDB compatibility)
 
 - Lightsail managed databases

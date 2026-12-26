@@ -43,10 +43,9 @@ word_count: 341
 
 Z = $\frac{Value - Mean}{St Dev}$
 
-
 ### 2.5 The Empirical Rule and Chebyshev’s Theorem
 
-#### **The Empirical Rule** | 68-95-99.7 Rule 
+#### **The Empirical Rule** | 68-95-99.7 Rule
 
 - **The Empirical Rule**::applies to **normal distributions** (bell-shaped and symmetric). It provides approximate percentages of data within specific standard deviations of the mean.
 
@@ -59,6 +58,7 @@ Z = $\frac{Value - Mean}{St Dev}$
   - **99.7%** of the data falls within **3 standard deviations** of the mean.
 
 - **Use Case**: This rule is commonly used when dealing with data that is approximately normally distributed.
+
 #### **Chebyshev’s Theorem**
 
 - **Chebyshev’s Theorem**::applies to **any distribution** (not limited to normal distributions). It provides a minimum percentage of data that lies within a specified number of standard deviations from the mean.

@@ -28,13 +28,11 @@ Markov chains
 
 - Widely used for simulations of complex distributions using MCMC
 
-MCMC vs OLS 
+MCMC vs OLS
 
 - **Markov Chain Monte Carlo**: is a *stochastic simulation technique* used to estimate parameters (especially when closed-form solutions are not feasible.)
 
 - MCMC generates samples from the posterior distribution of the parameters, allowing for uncertainty estimation and Bayesian inference.
-
-
 
 ### Specifics
 
@@ -58,8 +56,6 @@ Issue: Overspending could annoy our audience.
 
 - **Saturation Effect**: This models how much revenue changes.
 
-
-
 ### Equation
 
 $kpi = \alpha + trend + seasonality + media \: channels + noise$
@@ -74,7 +70,7 @@ $kpi = \alpha + trend + seasonality + media \: channels + noise$
 
 - $noise$
 
-**Carryover effect** | effect of adverising that occurs in time periods following the pulse of advertising. 
+**Carryover effect** | effect of adverising that occurs in time periods following the pulse of advertising.
 
 - Adstock
 
@@ -88,8 +84,6 @@ $kpi = \alpha + trend + seasonality + media \: channels + noise$
 
   - K = saturation `half_max_effective_concentration`
 
-
-
 ## Book
 
 [Bayes Playlist](https://www.youtube.com/playlist?list=PLFDbGp5YzjqXQ4oE4w9GVWdiokWB9gEpm)
@@ -98,13 +92,13 @@ $kpi = \alpha + trend + seasonality + media \: channels + noise$
 
 ### Outline
 
-**Ch 2-3** introduce Bayesian inference and the basic tools for performing Bayesian calculations. They emphasize a purely logical interpretation of probability theory. 
+**Ch 2-3** introduce Bayesian inference and the basic tools for performing Bayesian calculations. They emphasize a purely logical interpretation of probability theory.
 
 **Ch 4-7** build multiple linear regression as a Bayesian tool. Includes plotting results, interaction effects, overfitting, information theory
 
 **Ch 8-11** presents generalized linear models of several types. Includes Markov chain Monte Carlo (MCMC), non-linear models.
 
-**Ch 9** introduces maximum entropy as an explicit procedure to help us design these models. 
+**Ch 9** introduces maximum entropy as an explicit procedure to help us design these models.
 
 **Ch 10-11** detail the models themselves
 
@@ -127,7 +121,6 @@ Instead of choosing among various black-box tools for testing null hypotheses, w
 - **Multilevel models**: aka hierarchical linear models, mixed-effects models, nested models)
 
 - **Information criteria**
-
 
 #### Bayesian
 !!! sam
@@ -165,8 +158,6 @@ Instead of choosing among various black-box tools for testing null hypotheses, w
 | **Typical business question** | “Is the ad-spend effect significantly ≠ 0 at α = 0.05?”  | “What’s the probability the ad-spend ROI exceeds 1.2 ×?”               |
 | **How uncertainty enters**    | Via repeated-sampling logic.                             | Via prior ⊕ likelihood producing posterior.                            |
 
-
-
 #### Multilevel
 
 **Multilevel models**—also known as hierarchical, random effects, varying effects, or mixed effects models—are becoming 'de rigueur' in the biological and social sciences.
@@ -177,7 +168,7 @@ Why?
 
 - To adjust estimates for **imbalance in sampling**. (When some individuals, locations, or times are sampled more than others.)
 
-- To study **variation**. When there is variation among individuals / groups **within** the data. 
+- To study **variation**. When there is variation among individuals / groups **within** the data.
 
 - To **avoid averaging**. Frequently, scholars pre-average some data to construct variables for a regression analysis. This can be dangerous, because averaging removes variation. It therefore manufactures false confidence. Multilevel models allow us to preserve the uncertainty in the original, pre-averaged values, while still using the average to make predictions.
 
@@ -197,7 +188,7 @@ These benefits don’t come for free, however. Fitting and interpreting multilev
 
 Examples of criterion: AIC, DIC, WAIC
 
-1. Explicitly build a model of the prediction task 
+1. Explicitly build a model of the prediction task
 
 2. Use that model to estimate performance of each model
 
@@ -211,12 +202,11 @@ Many statisticians have never used information criteria in an applied problem, a
 
 ---
 
-
 ### 02 Overview
 
-"If you want to know something, condition on it." 
+"If you want to know something, condition on it."
 
-1. You don't know $p$. 
+1. You don't know $p$.
 
 2. Assume you did, then tell me what would happen as a result.
 
@@ -224,17 +214,15 @@ Many statisticians have never used information criteria in an applied problem, a
 
 The target of inference in Bayesian inference is a posterior probability distribution. Posterior probabilities state the relative numbers of ways each conjectured cause of the data could have produced the data. These relative numbers indicate plausibilities of the different conjectures. These plausibilities are updated in light of observations, a process known as Bayesian updating.
 
-More mechanically, a Bayesian model is a composite of a likelihood, a choice of parameters, and a prior. 
+More mechanically, a Bayesian model is a composite of a likelihood, a choice of parameters, and a prior.
 
-- The **likelihood** provides the plausibility of an *observation* (data), given a fixed value for the parameters. 
+- The **likelihood** provides the plausibility of an *observation* (data), given a fixed value for the parameters.
 
-- The **prior** provides the plausibility of each possible value of the *parameters*, before accounting for the observation (data). 
+- The **prior** provides the plausibility of each possible value of the *parameters*, before accounting for the observation (data).
 
 - The rules of probability tell us that the logical way to compute the plausibilities, after accounting for the data, is to use Bayes’ theorem. This results in the **posterior distribution**.
 
-
-
-**2.1.3. From counts to probability.** 
+**2.1.3. From counts to probability.**
 
 [Example pg 41](https://i.imgur.com/TxLMV0f.png)
 
@@ -251,7 +239,7 @@ ways/sum(ways)
 
 - **Parameter (p)** | A conjectured proportion. It’s just a way of indexing possible explanations of the data.
 
-- **Likelihood** | Relative \# of ways that a *p* can produce the data. 
+- **Likelihood** | Relative \# of ways that a *p* can produce the data.
   How to derive?
   (1) Enumerate all possible sequences
   (2) Eliminate ones inconsistent with the data
@@ -272,16 +260,13 @@ Bayesian design loop
 
 3. **Evaluate**: All statistical models require supervision, leading possibly to model revision.
 
+Suppose you have a globe representing Earth. You are curious how much of the surface is covered in water. You adopt the following strategy:
 
-Suppose you have a globe representing Earth. You are curious how much of the surface is covered in water. You adopt the following strategy: 
+1. Toss globe in air & catch it.
 
-1. Toss globe in air & catch it. 
-
-2. Record surface under right finger (water or land). 
+2. Record surface under right finger (water or land).
 
 3. Repeat.
-
-
 
 #### 2.3. Components of the model
 3 kinds of things we counted
@@ -298,7 +283,7 @@ Equation on Pg 47
 
 **Likelihood**: Mathematical formula that tells us the relative \# of ways to see the data $water$, given values for $p$ and $n$.
 
-[Example](https://i.imgur.com/c16ZJRD.png) | For the globe tossing model, the likelihood can be derived from the data story. We end up with Binomial distribution. 
+[Example](https://i.imgur.com/c16ZJRD.png) | For the globe tossing model, the likelihood can be derived from the data story. We end up with Binomial distribution.
 
 - Two possible: *water* (W) and *land* (L)
 
@@ -326,7 +311,7 @@ dbinom( water , size=tosses , prob=prop )
 
 **Parameters**: Quantities representing conjectures that we wish to estimate from data.
 
-In the binomial likelihood, our adjustable inputs are 
+In the binomial likelihood, our adjustable inputs are
 
 - $p$ (the probability of seeing a Water)
 
@@ -356,7 +341,7 @@ More generally, priors are useful for constraining parameters to reasonable rang
 
 Pg 50
 
-**Posterior distribution**: Resulting estimates for each unique combo of 
+**Posterior distribution**: Resulting estimates for each unique combo of
 
 - Data (waters we get)
 
@@ -381,8 +366,6 @@ The **mathematical procedure** that defines the logic of the posterior distribut
    $Pr(w, p) = Pr(w|p) \:\: * \:\: Pr(p)$
 
    $Pr(rain \: \& \: cold) = Pr(rain \: when \: cold) * Pr(cold)$
-
-   
 
 2. Same as \#1, just flip the right-hand
 
@@ -438,13 +421,13 @@ One of the simplest conditioning techniques is grid approximation. While most pa
 
 **Quadratic (Gaussian) approximation** (pg 55)
 
-The grid approximation strategy scales very poorly with model complexity, so it won’t get us very far. 
+The grid approximation strategy scales very poorly with model complexity, so it won’t get us very far.
 
 A useful approach is quadratic approximation. Under quite general conditions, the region near the peak of the posterior distribution will be nearly Gaussian—or “normal”—in shape. This means the posterior distribution can be usefully approximated by a Gaussian distribution. A Gaussian distribution is convenient, because it can be completely described by only two numbers: the location of its center (mean) and its spread (variance).
 
-A Gaussian approximation is called “quadratic approximation” because the **logarithm of a Gaussian distribution forms a parabola**. And a parabola is a quadratic function. So this approximation essentially represents any log-posterior with a parabola. We’ll use quadratic approximation for much of the first half of this book. For many of the most common procedures in applied statistics—linear regression, for example—the approximation works very well. Often, it is even exactly correct, not actually an approximation at all. 
+A Gaussian approximation is called “quadratic approximation” because the **logarithm of a Gaussian distribution forms a parabola**. And a parabola is a quadratic function. So this approximation essentially represents any log-posterior with a parabola. We’ll use quadratic approximation for much of the first half of this book. For many of the most common procedures in applied statistics—linear regression, for example—the approximation works very well. Often, it is even exactly correct, not actually an approximation at all.
 
-1. Find the posterior mode. This is usually accomplished by some optimization algorithm, a procedure that virtually “climbs” the posterior distribution, as if it were a mountain. The golem doesn’t know where the peak is, but it does know the slope under its feet. There are many well-developed optimization procedures, most of them more clever than simple hill climbing. But all of them try to find peaks. 
+1. Find the posterior mode. This is usually accomplished by some optimization algorithm, a procedure that virtually “climbs” the posterior distribution, as if it were a mountain. The golem doesn’t know where the peak is, but it does know the slope under its feet. There are many well-developed optimization procedures, most of them more clever than simple hill climbing. But all of them try to find peaks.
 
 2. Once you find the peak of the posterior, you must estimate the curvature near the peak. This curvature is sufficient to compute a quadratic approximation of the entire posterior distribution. In some cases, these calculations can be done analytically, but usually your computer uses some numerical technique instead.
 
@@ -452,15 +435,13 @@ A Gaussian approximation is called “quadratic approximation” because the **l
 
 **Markov chain Monte Carlo** (pg 58)
 
-There are lots of important model types, like multilevel (mixed-effects) models, for which neither grid approximation nor quadratic approximation is always satisfactory. 
+There are lots of important model types, like multilevel (mixed-effects) models, for which neither grid approximation nor quadratic approximation is always satisfactory.
 
 As a result, various counterintuitive model fitting techniques have arisen. The most popular of these is Markov chain Monte Carlo (MCMC), which is a family of conditioning engines capable of handling highly complex models.
 
-**Instead of attempting to compute or approximate the posterior distribution directly, MCMC techniques merely draw samples from the posterior.** You end up with a collection of parameter values, and the frequencies of these values correspond to the posterior plausibilities. You can then build a picture of the posterior from the histogram of these samples. 
+**Instead of attempting to compute or approximate the posterior distribution directly, MCMC techniques merely draw samples from the posterior.** You end up with a collection of parameter values, and the frequencies of these values correspond to the posterior plausibilities. You can then build a picture of the posterior from the histogram of these samples.
 
 We nearly always work directly with these samples, rather than first constructing some mathematical estimate from them. And the samples are in many ways more convenient than having the posterior, because they are easier to think with. And so that’s where we turn in the next chapter, to thinking with samples.
-
-
 
 ### 03 Samples
 

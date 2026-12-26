@@ -56,7 +56,7 @@ AWS
 
     1. Docker ⟶ build container image
 
-    2. ECR → stores the image
+    2. ECR ⟶ stores the image
 
     3. ECS Task Definition (`Fargate`) ⟶ defines _what_ runs
 
@@ -66,4 +66,4 @@ AWS
 
         2. **Run Task** ⟶ one-off or batch job; starts, runs, exits
 
-    5. CloudWatch → logs + health
+    5. CloudWatch ⟶ logs + health

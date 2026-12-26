@@ -22,23 +22,17 @@ word_count: 686
 >
 >"LDA is a statistical model of document collections that tries to capture this intuition of assigning words to their topics"
 
-
-
 > Key Insights
 >
 > 1. Topic models are algorithms for **discovering the main themes** that pervade a large and otherwise unstructured collection of documents. Topic models can organize the collection according to the discovered themes.
 > 2. Topic modeling algorithms can be **applied to massive collections** of documents. Recent advances in this field allow us to analyze streaming collections, like you might find from a Web API.
 > 3. Topic modeling algorithms **can be adapted** to many kinds of data. Among other applications, they have been used to find patterns in genetic data, images, and social networks.
 
-
-
 **Objective**: We are looking to find **groups** (similar to clustering)
 
 1. Model the topics that exist in our data  
 
 2. Find the underlying themes (ie topics)
-
-
 
 Model types
 
@@ -59,8 +53,6 @@ Most popular algorithms:
 
 4. **Latent Semantic Analysis (LSA):** LSA, also known as Latent Semantic Indexing (LSI), uses singular value decomposition (SVD) to reduce the dimensionality of the document-term matrix. It aims to capture the latent semantic structure in the data.
 
-
-
 #### LDA
 
 LDA | Automatically discover topics from sentences
@@ -73,7 +65,6 @@ Strengths v weaknesses
 
 Assumes
 
-
  -  There is a set distribution of topic for our documents
 
  -  Order of documents doesn't matter
@@ -81,7 +72,6 @@ Assumes
  -  Bag of words - order doesn't matter
 
 Parameters
-
 
  - topic
 
@@ -103,7 +93,7 @@ Distributions
 
 - Each document is a distribution of topics  
 
-- Each column is a topic (multinomial distributions)    
+- Each column is a topic (multinomial distributions)
 
 - Each row is a word  
 

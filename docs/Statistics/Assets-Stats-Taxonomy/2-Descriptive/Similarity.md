@@ -18,7 +18,6 @@ word_count: 282
 > - Identifying Patterns and Anomalies
 > - Correlation Analysis
 
-
 ### Similarity
 
 [Image: Types of Similarity](https://i.imgur.com/vVFUNGz.png)
@@ -28,7 +27,6 @@ word_count: 282
 - **Contextual** | Think clusters. Points within a cluster are similar.
 
 - **Conceptual** | Think philosophy.
-
 
 ### Computing | Continuous Data
 
@@ -44,7 +42,7 @@ word_count: 282
 ### Computing | Mixed Data (Gower)
 
 **Gower Distance**
-For each variable type: 
+For each variable type:
 
 1. Select distance metric
 
@@ -58,8 +56,6 @@ Then, apply linear combo to calculate final distance matrix
 * **Ordinal**: Variable is first ranked, then Manhattan distance is used with a special adjustment for ties
 
 * **Nominal**: Variables of k categories are first converted into `k` binary columns and then the [Dice coefficient](http://stats.stackexchange.com/a/55802/21654) is used
-
-
 
 ### Computing | Nominal
 

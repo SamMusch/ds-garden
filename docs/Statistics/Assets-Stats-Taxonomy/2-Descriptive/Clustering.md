@@ -23,7 +23,6 @@ word_count: 500
 | **Density-based** | Identifies dense regions of points.      | - Handles arbitrary cluster shapes.<br>- Can filter out noise and outliers.                        | - Struggles with varying densities.<br>- Sensitive to parameter tuning.                     | Clustering with noise or irregular cluster shapes.    |
 | **Grid-based**    | Grid-based data partitioning.            | - Fast processing regardless of dataset size.<br>- Scalable for large datasets.                    | - Resolution depends on grid size.<br>- Struggles with very high-dimensional data.          | Fast clustering of large-scale datasets.              |
 
-
 #### Partitioning
 
 K-means
@@ -46,8 +45,6 @@ K-means
 
   - Use dbscan instead
 
-
-
 #### Hierarchical
 
 1. Agglomerative - opposite of divisive
@@ -60,11 +57,9 @@ K-means
 
 <img src="https://i.imgur.com/3i4Ma0H.png" style="zoom:67%;" />
 
-
-
 #### Density
 
-**Motivation**: What if not circular?   
+**Motivation**: What if not circular?
 
 - General idea of DB = continue growing cluster as long as we are meeting some threshold (min data points)
 
@@ -105,10 +100,6 @@ K-means
   b = Avg distance from all points in *nearest* cluster
 
 <img src="https://i.imgur.com/54dXKiC.png" style="zoom:80%;" />
-
-
-
-
 
 2. **Gap statistic**: does the additional cluster add anything meaningful? Visualized with the **elbow plot**.
 

@@ -14,25 +14,25 @@ word_count: 41
 
 Amazon
 
-- Athena 
+- Athena
 
-- CloudSearch 
+- CloudSearch
 
-- DataZone 
+- DataZone
 
-- EMR 
+- EMR
 
-- FinSpace 
+- FinSpace
 
-- Kinesis 
+- Kinesis
 
-- Data Firehose 
+- Data Firehose
 
-- Managed Service for Apache Flink 
+- Managed Service for Apache Flink
 
-- Kinesis Data Streams 
+- Kinesis Data Streams
 
-- Kinesis Video Streams 
+- Kinesis Video Streams
 
 - [[Analytics-OpenSearch]]
 
@@ -40,9 +40,9 @@ Amazon
 
     - Serverless
 
-- Redshift 
+- Redshift
 
-- Redshift Serverless 
+- Redshift Serverless
 
 Quick Suite
 

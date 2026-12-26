@@ -26,7 +26,6 @@ Anomaly vs Outlier
     Here is a taxonomy of anomaly detection, based on..
 
 
-
 ### Background
 #### **1. Data Type**
 
@@ -35,6 +34,7 @@ Anomaly vs Outlier
 - **Static vs. Dynamic** (times series, sequential)
 
 - **Structured vs. Unstructured** (database vs data like images/text)
+
 #### **2. Nature of Anomalies**
 
 - **Point:** Individual point differs from norm.
@@ -42,6 +42,7 @@ Anomaly vs Outlier
 - **Contextual:** Data points that are anomalous only in a specific context (e.g., a low temperature in summer).
 
 - **Collective:** Groups of related data points differ from norm
+
 #### **3. Learning Paradigm**
 
 - **Supervised**: Using labeled data
@@ -49,6 +50,7 @@ Anomaly vs Outlier
 - **Semi-supervised**: Train on normal data, find new points that differ (eg, Autoencoders trained on normal data)
 
 - **Unsupervised**: Use clustering, density estimation, or outlier scoring.
+
 ### **4. Detection Methods**
 
 - **Statistical**: Assumes data follows a known statistical distribution; anomalies are deviations from this distribution.
@@ -70,7 +72,6 @@ Anomaly vs Outlier
     - Local Outlier Factor (LOF)
 
 ---
-
 
 ## Background
 ### 1. Data Type
@@ -99,7 +100,6 @@ Anomaly vs Outlier
     | **Unstructured** | Data without a strict schema (text, images, audio)          | Image anomaly detection, log-text analysis | - CNNs for images <br>- transformer-based text models            |
 
 
-
 ### 2. Nature of Anomalies
 
 | **Type**                 | **Definition**                                                                                                         | **Example**                                             | **Notes**                                                                                               |
@@ -118,7 +118,6 @@ Anomaly vs Outlier
 |**Unsupervised**|No labels; rely on inherent data structure to find outliers|Clustering (DBSCAN, k-means), LOF, isolation forest|**Pros**: No labels needed;  <br>**Cons**: Often requires careful parameter tuning; might flag too many or too few points|
 
 ---
-
 
 ## 4. Detection Methods
 
@@ -154,7 +153,6 @@ Notes
 
   - Rely on data-driven density estimation (e.g., histograms, kernel density) or rank-based methodologies.
 
-
 ### 4.2 Machine Learning Methods
 
 | **Method**         | **Key Idea**                                               | **Examples**             | **Notes**                                                           |
@@ -170,8 +168,6 @@ Notes
     - Is it far away from its cluster? If **yes** --> outlier
 
     - Is the cluster small or sparse? if **yes** --> outlier
-
-
 
 ### 4.3 Proximity-Based Methods
 
@@ -192,7 +188,6 @@ Steps using 3 nn as an example
 
 - Step 4: LOF = Avg local reach density of neighbors / my local reach density
 
-
 ### 4.4 Subset Scanning
 
 |**Approach**|**Key Idea**|**Examples**|**Notes**|
@@ -202,7 +197,6 @@ Steps using 3 nn as an example
 |**Predictive Models**|Build a forecast or expected behavior, compare to actual|Regressions, ARIMA, machine learning|Subsets that deviate significantly from predictions are flagged|
 
 ---
-
 
 ## Time-Dependent Anomaly Detection
 

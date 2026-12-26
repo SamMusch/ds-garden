@@ -37,17 +37,16 @@ word_count: 314
     2. After accounting for these ^, learn how variables are dependent of independent on each other.
 
 
-
 ### Anatomy - Analogy
 
 | Term                             | Intuition                            | Example                                           |
 | -------------------------------- | ------------------------------------ | ------------------------------------------------- |
 | **Node**                         | A measurable fact, an RV.            | `IceCreamSales`                                   |
-| **Edge (arrow)**                 | Direct influence.                    | `Season → SharkAttacks`                           |
+| **Edge (arrow)**                 | Direct influence.                    | `Season ⟶ SharkAttacks`                           |
 | **Parents**                      | Immediate influencers of a node.     | `Parents(IceCreamSales) = {Season}`               |
 | **Root**                         | Node with no parents.                | `Season`                                          |
 | **Leaf**                         | Node with no children.               | `SharkAttacks`                                    |
-| **Directed Acyclic Graph (DAG)** | No feedback loops (1-direction only) | `Season → IceCreamSales`, `Season → SharkAttacks` |
+| **Directed Acyclic Graph (DAG)** | No feedback loops (1-direction only) | `Season ⟶ IceCreamSales`, `Season ⟶ SharkAttacks` |
 
 ### Why Bayesian Networks?
 
@@ -69,10 +68,10 @@ A BN encodes one master rule:
 
 That rule plus the graph’s geometry lets us test independence with **d‑separation**:
 
-1. **Chain** (A → B → C): Knowing B “blocks” A from C.  
+1. **Chain** (A ⟶ B ⟶ C): Knowing B “blocks” A from C.  
 
-2. **Fork** (A ← B → C): Knowing B blocks A from C.  
+2. **Fork** (A ← B ⟶ C): Knowing B blocks A from C.  
 
-3. **Collider** (A → B ← C): *Not* knowing B keeps A and C independent, but *observing* B **unblocks** the path—“explaining away.”
+3. **Collider** (A ⟶ B ← C): *Not* knowing B keeps A and C independent, but *observing* B **unblocks** the path—“explaining away.”
 
 [Imgur | How to compute joint probabilities using a Bayes Net](https://i.imgur.com/oUKb0dk.png)

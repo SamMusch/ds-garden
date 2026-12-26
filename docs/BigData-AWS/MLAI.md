@@ -78,7 +78,6 @@ word_count: 100
 </div>
 
 
-
 ### Bedrock
 !!! sam
     ***Bedrock*** provides an API to access AI models.

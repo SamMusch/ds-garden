@@ -49,7 +49,6 @@ Phase 2 - Min confidence (one leading to the other)
 In this example, the combo of `c + d + e` was frequent. By definition, all **subsets** (less detail) above must all be frequent with each other.
 [Image](https://i.imgur.com/u5I0RsF.png)
 
-
 ---
 
 The combo `a + b` was infrequent. All resulting **supersets** (greater detail) must also be infrequent

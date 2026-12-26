@@ -24,7 +24,6 @@ word_count: 403
 | Kurtosis                        |                                                   | A measure of how much mass is contained in the tails of a probability distribution. (3 = normal distribution, anything past 3 is called *leptokurtic*, or heavy-tailed.)                             |
 | Moments                         |                                                   | *Shown below*                                                                                                                                                                                        |
 
-
 !!! sam
     **Calculating Standard Deviation**: Applies to both discrete and continuous.
 
@@ -48,7 +47,6 @@ word_count: 403
        $n-1$ in sample denominator because $\bar{x}$ consumes 1 degree of freedom. (called "Bessel's correction")
 
     5. **Take the square root for standard deviation**.
-
 
 
 !!! sam

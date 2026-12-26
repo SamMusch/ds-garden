@@ -36,7 +36,6 @@ Be able to articulate what are the main ideas of sparse coding and (stacked) aut
 
    - maybe race doesn't matter on its own, but race * age does
 
-
 Notes
 
 - Instead of having a small set of neurons in the final layer, we are looking to map the original neurons back to themselves (encode and then decode)

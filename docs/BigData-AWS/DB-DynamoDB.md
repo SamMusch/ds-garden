@@ -18,7 +18,6 @@ word_count: 365
 
 - removes the need to manage servers, storage, or replication
 
-
 ### Architecture and features
 
 - **does**: auto-partitions data across multiple servers
@@ -33,11 +32,9 @@ offers
 
 - **Time-to-Live** expiration for automatic item deletion
 
-
 - **DynamoDB Accelerator (DAX)** adds in-memory caching
 
 - **DynamoDB Streams** capture real-time item changes for event-driven workflows.
-
 
 ### Integrations and ecosystem
 
@@ -45,7 +42,7 @@ Services
 
 - AWS Lambda for serverless triggers
 
-- Kinesis for streaming analytics 
+- Kinesis for streaming analytics
 
 - Redshift & OpenSearch Service for analytics
 
@@ -58,8 +55,6 @@ Dev interactions
 - CLI
 
 - SDK
-
-
 
 # Details
 ### 1) Define the mental model
@@ -113,7 +108,6 @@ Sequence:
 4. Add secondary indexes _only if required_.
 
 If you design tables first, you will redesign them later.
-
 
 ---
 

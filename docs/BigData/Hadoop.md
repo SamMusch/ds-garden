@@ -112,7 +112,6 @@ word_count: 323
         - *serve*: via BI/ML/search
 
 
-
 !!! sam
     Modern stacks typically:
 

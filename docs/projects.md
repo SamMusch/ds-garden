@@ -18,7 +18,7 @@ word_count: 410
 
     - [[ML-TS]] - Notes
 
-This was a project I completed after taking a deep-dive into LSTMs. The objective is to predict daily household electricity consumption given 4 years of data. 
+This was a project I completed after taking a deep-dive into LSTMs. The objective is to predict daily household electricity consumption given 4 years of data.
 
 ---
 

@@ -48,8 +48,6 @@ Procedure
 
 - Eigen values = value from the original features
 
-
-
 ### Reduction Techniques
 (PCA, Factor Analysis, t-SNE, UMAP)
 

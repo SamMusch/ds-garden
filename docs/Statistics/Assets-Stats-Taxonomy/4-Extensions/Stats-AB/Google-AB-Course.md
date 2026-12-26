@@ -16,7 +16,6 @@ word_count: 402
 
 > Statistics textbooks frequently define power to mean the same thing as sensitivity, that is, 1 - beta. However, conversationally power often means the probability that your test draws the correct conclusions, and this probability depends on both alpha and beta. In this course, we'll use the second definition, and we'll use sensitivity to refer to 1 - beta. [Link](https://learn.udacity.com/courses/ud257/lessons/9983ee8a-91e6-4c2b-9440-66e00839c98e/concepts/f0e603b9-d105-4028-9443-428fd78ce3d1/instructions?lesson_tab=lesson)
 
-
 #### 2 samples proportions
 
 Effect size (aka *Difference* below): The minimum size of the effect that you hope to be able to detect.
