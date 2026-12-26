@@ -65,8 +65,8 @@
       const stopWhen = (n) =>
         n &&
         n.nodeType === 1 &&
-        levels.has(n.tagName) &&
-        // stop at same or higher level
+        /^H[1-6]$/.test(n.tagName) &&
+        // stop at any heading of the same or higher level, even ones we don't fold
         (n.tagName <= currentLevel);
 
       while (node && !stopWhen(node)) {
