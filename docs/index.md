@@ -89,14 +89,14 @@
       - **Stats-AB/**
         - [AB-Testing](Statistics/Assets-Stats-Taxonomy/4-Extensions/Stats-AB/AB-Testing/) — 1 min
         - [Google-AB-Course](Statistics/Assets-Stats-Taxonomy/4-Extensions/Stats-AB/Google-AB-Course/) — 2 min
-  - **Cards/**
-    - [Data-Types-Analysis-Choice](Statistics/Cards/Data-Types-Analysis-Choice/) — 2.2 min
-    - [OLS-Assumptions-BLUE](Statistics/Cards/OLS-Assumptions-BLUE/) — 3.5 min
-    - [Power](Statistics/Cards/Power/) — 1.5 min
-    - [Quantile-plots](Statistics/Cards/Quantile-plots/) — 0.5 min
-    - [R-functions-p-q-d-r](Statistics/Cards/R-functions-p-q-d-r/) — 0.6 min
-    - [Regression](Statistics/Cards/Regression/) — 5.2 min
-    - [Symbols](Statistics/Cards/Symbols/) — 4 min
+  - **Atomic-Cards/**
+    - [Data-Types-Analysis-Choice](Statistics/Atomic-Cards/Data-Types-Analysis-Choice/) — 2.2 min
+    - [OLS-Assumptions-BLUE](Statistics/Atomic-Cards/OLS-Assumptions-BLUE/) — 3.5 min
+    - [Power](Statistics/Atomic-Cards/Power/) — 1.5 min
+    - [Quantile-plots](Statistics/Atomic-Cards/Quantile-plots/) — 0.5 min
+    - [R-functions-p-q-d-r](Statistics/Atomic-Cards/R-functions-p-q-d-r/) — 0.6 min
+    - [Regression](Statistics/Atomic-Cards/Regression/) — 5.2 min
+    - [Symbols](Statistics/Atomic-Cards/Symbols/) — 4 min
 
 
 <!-- toc:end -->
