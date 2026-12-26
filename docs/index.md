@@ -48,6 +48,7 @@
   - [ML-01](ML/ML-01/) — 4.2 min
   - [ML-03-Classification](ML/ML-03-Classification/) — 8.3 min
   - [ML-04-Regression](ML/ML-04-Regression/) — 1.2 min
+  - [ML-05-SVM](ML/ML-05-SVM/)
   - [ML-07-Ensemble](ML/ML-07-Ensemble/) — 3.1 min
   - [ML-10-DL](ML/ML-10-DL/) — 5.7 min
   - [_ML-MOC](ML/ML-MOC/) — 0.3 min
