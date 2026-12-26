@@ -1,0 +1,73 @@
+/* --- Content tabs (from Obsidian ```tabs blocks) ---
+   Matches the "Tabs plugin" section of bear-style-2.css in notes-vault. */
+:root {
+  --sam-tab-bg: #f5f6f8;
+  --sam-tab-bg-hover: #e9ebef;
+  --sam-tab-active-bg: color-mix(in srgb, #a281ee 16%, white); /* raise the % for a stronger fill */
+  --sam-tab-panel-bg: #f5f6f8;
+  --sam-tab-radius: 6px;
+}
+
+/* Tab row: no divider line, no sliding underline */
+.md-typeset .tabbed-set > .tabbed-labels.tabbed-labels {
+  gap: 4px;
+  max-width: 100%;
+  margin: 0; /* on phones Material makes the row full-bleed; keep it in line with the panel */
+  padding: 0;
+  box-shadow: none;
+}
+.md-typeset .tabbed-set > .tabbed-labels::before,
+.md-typeset .tabbed-set > .tabbed-labels::after {
+  display: none;
+}
+
+/* Tab buttons */
+.md-typeset .tabbed-labels > label {
+  padding: 4px 12px;
+  border: none;
+  border-radius: var(--sam-tab-radius) var(--sam-tab-radius) 0 0;
+  background-color: var(--sam-tab-bg);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.md-typeset .tabbed-labels--linked > label {
+  padding: 0; /* the link inside the label carries the padding */
+}
+.md-typeset .tabbed-labels--linked > label > a {
+  padding: 4px 12px;
+}
+.md-typeset .tabbed-labels > label:hover {
+  background-color: var(--sam-tab-bg-hover);
+}
+
+/* Active tab (Material has no "active" class, so match by position; up to 10 tabs) */
+.md-typeset .tabbed-set > input:nth-child(1):checked ~ .tabbed-labels > :nth-child(1),
+.md-typeset .tabbed-set > input:nth-child(2):checked ~ .tabbed-labels > :nth-child(2),
+.md-typeset .tabbed-set > input:nth-child(3):checked ~ .tabbed-labels > :nth-child(3),
+.md-typeset .tabbed-set > input:nth-child(4):checked ~ .tabbed-labels > :nth-child(4),
+.md-typeset .tabbed-set > input:nth-child(5):checked ~ .tabbed-labels > :nth-child(5),
+.md-typeset .tabbed-set > input:nth-child(6):checked ~ .tabbed-labels > :nth-child(6),
+.md-typeset .tabbed-set > input:nth-child(7):checked ~ .tabbed-labels > :nth-child(7),
+.md-typeset .tabbed-set > input:nth-child(8):checked ~ .tabbed-labels > :nth-child(8),
+.md-typeset .tabbed-set > input:nth-child(9):checked ~ .tabbed-labels > :nth-child(9),
+.md-typeset .tabbed-set > input:nth-child(10):checked ~ .tabbed-labels > :nth-child(10) {
+  background-color: var(--sam-tab-active-bg);
+}
+
+/* Scroll arrows, shown when the tabs don't fit (phones) */
+.md-typeset .tabbed-set > .tabbed-labels ~ .tabbed-control.tabbed-control {
+  width: 1.2rem;
+  height: calc(1.4 * 0.7rem + 8px); /* same as a tab */
+  margin: 0;
+  padding: 0;
+}
+.md-typeset .tabbed-control .tabbed-button {
+  margin-top: 0;
+}
+
+/* Content panel under the tabs */
+.md-typeset .tabbed-set > .tabbed-content {
+  padding: 0.6rem 1rem;
+  background-color: var(--sam-tab-panel-bg);
+  border-radius: 0 var(--sam-tab-radius) var(--sam-tab-radius) var(--sam-tab-radius);
+}

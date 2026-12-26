@@ -8,6 +8,7 @@ extra_css:
   - stylesheets/ad-sam.css
   - stylesheets/heading-fold.css
   - stylesheets/horiz-blocks.css
+  - stylesheets/tabs.css
 
 extra_javascript:
   - javascripts/ad-sam-copy.js
