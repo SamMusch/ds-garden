@@ -56,6 +56,10 @@
 
 **ML-Atomic/**
 
+  - [DL-Activation-Functions](ML-Atomic/DL-Activation-Functions/)
+  - [DL-Architectures](ML-Atomic/DL-Architectures/)
+  - [DL-Output-Layer-Loss](ML-Atomic/DL-Output-Layer-Loss/)
+  - [DL-Vanishing-Gradients](ML-Atomic/DL-Vanishing-Gradients/)
   - [Lift](ML-Atomic/Lift/)
   - [Over-Under-Fitting](ML-Atomic/Over-Under-Fitting/)
   - [Random-Subspaces-Patches](ML-Atomic/Random-Subspaces-Patches/)
@@ -63,7 +67,6 @@
   - [TS-Forecasting-Methods](ML-Atomic/TS-Forecasting-Methods/)
   - [TS-Stationarity](ML-Atomic/TS-Stationarity/)
   - [TS-Windowing](ML-Atomic/TS-Windowing/)
-  - [Vanishing-Gradients](ML-Atomic/Vanishing-Gradients/)
 
 **Statistics/**
 

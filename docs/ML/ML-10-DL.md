@@ -31,13 +31,23 @@ Links
 
 [Forward Pass](https://i.imgur.com/WmSn5ZH.jpeg)
 
+
+**Ch 10**: introduce ANNs ⟶ move on to MLPs ⟶ other chapters for other architectures
+
+Architectures compared: see [[DL-Architectures]].
+
+
 Key concepts:
 
 - The activation function is a hyperparameter, the weights & biases are parameters.
 
+- Weights must start out random. If a layer's neurons all start with the same weights, they get identical updates and act like a single neuron.
+
 Key terms:
 
 - *TLUs (threshold logic units)*: calculate a weighted sum of inputs ⟶ apply a threshold to produce a binary output
+
+- _Perceptron_: a single layer of TLUs; can only learn linear boundaries (e.g., can't solve XOR)
 
 - _FNN (feedforward neural network)_: The architecture that the signal flows only in one direction from the inputs to the outputs
 
@@ -122,7 +132,7 @@ Notes
     1. (Forward) Feed into network  
 
     2. For each layer, the output is found based on **connection** (weight & bias)
-       Note that the connection is not linear so that we can take derivative using the chain rule.
+       Note that the activation is nonlinear so that stacked layers don't collapse into one linear layer. The chain rule only needs usable gradients, which the step function lacks.
 
     3. Finds total network error
 
@@ -151,6 +161,10 @@ Pg 323 | [Paper by Leslie Smith](https://arxiv.org/abs/1803.09820)
 
     - **\# of iterations**: Don't worry about it, use Early Stopping instead
 
+
+Output activation & loss by task: see [[DL-Output-Layer-Loss]].
+
+Activation functions: see [[DL-Activation-Functions]].
 
 ### Tips for training NN
 
@@ -182,6 +196,8 @@ Pg 323 | [Paper by Leslie Smith](https://arxiv.org/abs/1803.09820)
 [Regularization](Regularization)
 
 ### Why not just add more layers?
+
+See [[DL-Vanishing-Gradients]].
 
 !!! sam
     **Root cause**: Backprop _multiplies_ gradients layer-by-layer from later layers → early layers, so small factors compound toward 0 and large ones blow up

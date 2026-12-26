@@ -2,7 +2,7 @@
 published: true
 ---
 
-Gradients shrink as backpropagation moves toward the lower layers (or back through earlier time steps in an RNN). The early layers' weights barely change, so training stalls or settles on a poor solution.
+Gradients shrink as backpropagation moves toward the lower layers, the ones closest to the input (or back through earlier time steps in an RNN). The early layers' weights barely change, so training stalls or settles on a poor solution.
 
 Weight update: $w \leftarrow w - \eta \cdot \frac{\partial L}{\partial w}$. A tiny gradient means a tiny update.
 
