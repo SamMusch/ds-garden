@@ -70,8 +70,8 @@
 
 **Statistics/**
 
-  - [Statistics-Taxonomy](Statistics/Statistics-Taxonomy/) — 4 min
   - [Stats-Glossary](Statistics/Stats-Glossary/) — 23.1 min
+  - [Statistics-Taxonomy](Statistics/Stats-Taxonomy/) — 4 min
   - **Assets-Stats-Taxonomy/**
     - **1-Foundations/**
       - [Linear-Algebra](Statistics/Assets-Stats-Taxonomy/1-Foundations/Linear-Algebra/) — 0.9 min

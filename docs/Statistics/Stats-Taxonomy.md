@@ -127,7 +127,7 @@ Descriptive statistics summarize and describe the features of a data set, whethe
 - **Distribution Visualization**  
 
   - Histograms, Density Plots, Boxplots  
-  [[Relative Position-Empirical Rule-Chebyshev]]
+  [[RelativePosition-EmpiricalRule-Chebyshev]]
 
 
 ### 2.2 Exploratory Data Analysis (EDA)
@@ -306,4 +306,4 @@ These areas build on both **descriptive** and **inferential** frameworks, often 
 
 - **Unsupervised Methods**  
 
-  - **[[Anomaly-Detection]]**, **[[Association-Rules]]**
+  - [[Anomaly-Detection]], [[Association-Rules]]
