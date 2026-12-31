@@ -1,7 +1,6 @@
 
 <!-- toc:start -->
 
-- [projects](projects copy/) — 2 min
 - [projects](projects/) — 2 min
 
 **BigData/**
