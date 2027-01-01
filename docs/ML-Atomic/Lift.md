@@ -1,7 +1,6 @@
 ---
 DateAdded: 2026-10-03 14:34:48
 DateCreated: 2026-10-03 14:31:05
-DateModified: 2026-10-03 15:19:29
 Topology: null
 ai_abstract: null
 kMDItemFSFinderFlags: '0'
