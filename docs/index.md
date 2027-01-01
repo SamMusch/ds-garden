@@ -12,7 +12,6 @@
   - [MCP](BigData/MCP/) — 3.7 min
   - [Networking-1](BigData/Networking-1/) — 3.4 min
   - [Networking-2-Containers](BigData/Networking-2-Containers/) — 2.9 min
-  - [Oreilly](BigData/Oreilly/) — 2.7 min
   - [Snowflake](BigData/Snowflake/) — 2.5 min
   - [Spark](BigData/Spark/) — 7.3 min
 

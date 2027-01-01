@@ -12,12 +12,7 @@ tags: null
 word_count: 449
 ---
 
-!!! sam
-    **Where it fits conceptually**  
-    This table belongs in the foundational part of any statistical methods overview, right after you introduce **types of variables** (nominal vs. interval/continuous).
-
-
-For the table below: Verify that underlying assumptions (normality, homoscedasticity, independence) are met, or consider non-parametric or alternative approaches if they are not.
+For the table below: Verify that underlying assumptions are met, or else use non-parametric approaches. (Assumptions being normality, homoscedasticity, independence.)
 
 | DV                                    | IV                                                       | **Typical Methods / Models**                                 | **Notes / Use Cases**                                        |
 | ------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
