@@ -21,7 +21,7 @@ word_count: 341
 
         1. percentile rank 
 
-        2. _z_-score
+        2. *z*-score
 
     3. Learn meaning of quartiles
 

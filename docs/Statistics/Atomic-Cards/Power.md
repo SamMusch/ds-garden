@@ -17,7 +17,7 @@ word_count: 295
 
 | Parameter                     | Meaning                                                                                                                                                                                              |
 | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **d**                         | **Effect size** (Cohen's _d_ for means, or *h* for proportions). <br>Measures standardized difference between 2 groups.<br>Cohen’s effect size conventions (small = 0.2, medium = 0.5, large = 0.8). |
+| **d**                         | **Effect size** (Cohen's *d* for means, or *h* for proportions). <br>Measures standardized difference between 2 groups.<br>Cohen’s effect size conventions (small = 0.2, medium = 0.5, large = 0.8). |
 | **power**                     | Probability of correctly rejecting the null. <br>80% --> "If there is an effect, I want an 80% of detecting it."                                                                                     |
 | **sig.level**                 |                                                                                                                                                                                                      |
 | **type = "one.sample"**       |                                                                                                                                                                                                      |

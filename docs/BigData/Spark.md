@@ -57,7 +57,7 @@ Libraries ([Spark Packages](https://spark-packages.org/))
 !!! sam
     **Why do we need a new engine like Spark?**
 
-    A **processor** (CPU): the chip that executes instructions. These include 1+ _cores_.
+    A **processor** (CPU): the chip that executes instructions. These include 1+ *cores*.
 
     How do computers become faster?
 
@@ -68,17 +68,17 @@ Libraries ([Spark Packages](https://spark-packages.org/))
     Spark optimizes for this ^ by executing tasks in *parallel*.
 
 
-In 2009, _Spark_ created by Matei Zaharia. Current model at the time was MapReduce.
+In 2009, *Spark* created by Matei Zaharia. Current model at the time was MapReduce.
 <div class="hb-row" markdown="block">
   <div class="hb-col" markdown="block">
-_MapReduce_ (model at the time)
+*MapReduce* (model at the time)
 
-- **Processing Model**: _Map_ into K-V pairs ⟶ shuffle & sort into groups ⟶ _reduce_ each group to compute result.
+- **Processing Model**: *Map* into K-V pairs ⟶ shuffle & sort into groups ⟶ *reduce* each group to compute result.
 
 - **Execution Storage**: Disk
   </div>
   <div class="hb-col" markdown="block">
-_Spark_ runs in-memory instead.
+*Spark* runs in-memory instead.
 
 - **Processing Model**: distributed data-parallel
 
@@ -155,7 +155,7 @@ MapReduce vs Spark
 
 - *Structured* (Datasets / DataFrames / SQL)
 
-_Partitions_: collection of rows, sits on a machine in cluster
+*Partitions*: collection of rows, sits on a machine in cluster
 
 *Transformations* & *Actions*
 

@@ -38,21 +38,21 @@ Quick Review
 
     - **Parallel**: Train models in parallel on different subsets of the data. `Min variance.`
 
-        - _Bagging_: with replacement (Bootstrapped aggregating)
+        - *Bagging*: with replacement (Bootstrapped aggregating)
 
-        - _Pasting_: w/o replacement
+        - *Pasting*: w/o replacement
 
-        - _Random Subspaces/Patches_: randomize features and/or instances
+        - *Random Subspaces/Patches*: randomize features and/or instances
 
         - *Random Forests*: Bagging + random feature selection at each split
 
     - **Sequential (Boosting)**: Train models sequentially, each correcting predecessor’s errors. `Min bias.`
 
-        - _AdaBoost_: reweights misclassified instances
+        - *AdaBoost*: reweights misclassified instances
 
-        - _Gradient Boosting_: fits to residual errors
+        - *Gradient Boosting*: fits to residual errors
 
-        - _XGBoost_: optimized gradient boosting algorithm through parallel processing, tree-pruning, handling missing values, and regularization to avoid overfitting/bias.
+        - *XGBoost*: optimized gradient boosting algorithm through parallel processing, tree-pruning, handling missing values, and regularization to avoid overfitting/bias.
 
     - **Stacking**: Train diverse base models in parallel, then combine predictions with a meta-model trained on their outputs.
 

@@ -104,13 +104,13 @@ word_count: 562
 !!! sam
     **advantages | why *embeddings* helps LLMs**:
 
-    - _Semantics_: better than just keywords
+    - *Semantics*: better than just keywords
 
-    - _Vector similarity_: rank docs by context relevance, send best to LLM (via `cosine similarity` or `dot-product distance`)
+    - *Vector similarity*: rank docs by context relevance, send best to LLM (via `cosine similarity` or `dot-product distance`)
 
-    - _Scalability_: turns text into numeric vectors, making search and comparison fast.
+    - *Scalability*: turns text into numeric vectors, making search and comparison fast.
 
-    - _Cross-modal alignment_: compare text / images / etc under a shared representation space.
+    - *Cross-modal alignment*: compare text / images / etc under a shared representation space.
 
 
 !!! sam

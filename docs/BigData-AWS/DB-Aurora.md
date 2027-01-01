@@ -59,7 +59,7 @@ All variants include
 ### 1. What Aurora is (conceptual)
 
 Read first: **Amazon Aurora overview**  
-Goal: understand _what problem it solves_.
+Goal: understand *what problem it solves*.
 
 Focus on:
 
@@ -82,7 +82,7 @@ Understand, in order:
 
 3. Result: faster failover, better read scaling, higher availability.
 
-Mental model: _Aurora is “cloud-native Postgres/MySQL,” not just hosted Postgres/MySQL._
+Mental model: *Aurora is “cloud-native Postgres/MySQL,” not just hosted Postgres/MySQL.*
 
 ### 3. Core Aurora concepts
 
@@ -110,7 +110,7 @@ Follow **one** tutorial:
 
 ---
 
-### 5. What to learn _after_
+### 5. What to learn *after*
 
 Only proceed if you’ll actually use Aurora:
 

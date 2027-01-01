@@ -60,7 +60,7 @@ MCP:
 - **scales integrations** across tools, reducing development overhead
 
 **Why there’s an MCP Catalog on Docker Hub**  
-Docker’s `MCP Catalog` is a registry of _containerized MCP servers_—each server enables AI agents to interact with a specific API or service (e.g., GitHub, MongoDB, Redis) via MCP. Developers can pull and run these MCP servers in Docker to extend AI workflows securely and consistently.
+Docker’s `MCP Catalog` is a registry of *containerized MCP servers*—each server enables AI agents to interact with a specific API or service (e.g., GitHub, MongoDB, Redis) via MCP. Developers can pull and run these MCP servers in Docker to extend AI workflows securely and consistently.
 
 **Why it’s significant for developers**
 

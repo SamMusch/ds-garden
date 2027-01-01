@@ -37,11 +37,11 @@ Key terms:
 
 - *TLUs (threshold logic units)*: calculate a weighted sum of inputs ⟶ apply a threshold to produce a binary output
 
-- _Perceptron_: a single layer of TLUs; can only learn linear boundaries (e.g., can't solve XOR)
+- *Perceptron*: a single layer of TLUs; can only learn linear boundaries (e.g., can't solve XOR)
 
-- _FNN (feedforward neural network)_: The architecture that the signal flows only in one direction from the inputs to the outputs
+- *FNN (feedforward neural network)*: The architecture that the signal flows only in one direction from the inputs to the outputs
 
-- _DNN (deep neural network)_: when an ANN contains a deep stack of hidden layers
+- *DNN (deep neural network)*: when an ANN contains a deep stack of hidden layers
 
 Steps:
 
@@ -160,9 +160,9 @@ Activation functions: see [[DL-Activation-Functions]].
 
     - *Regularization* (linked below)
 
-    - _Early stopping_: limit number of epochs when validation error stops improving
+    - *Early stopping*: limit number of epochs when validation error stops improving
 
-    - _Drop out_:
+    - *Drop out*:
 
         - Use separate mini batches ⟶ remove a certain percent from each training batch for each layer (Need to multiply all weights by `1 - drop %`)
 
@@ -188,7 +188,7 @@ Activation functions: see [[DL-Activation-Functions]].
 See [[DL-Vanishing-Gradients]].
 
 !!! sam
-    **Root cause**: Backprop _multiplies_ gradients layer-by-layer from later layers ⟶ early layers, so small factors compound toward 0 and large ones blow up
+    **Root cause**: Backprop *multiplies* gradients layer-by-layer from later layers ⟶ early layers, so small factors compound toward 0 and large ones blow up
 
     **Problems**
 

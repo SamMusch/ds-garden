@@ -70,9 +70,9 @@ word_count: 323
 
     1. **Ingest**
 
-        - _Batch_: **Sqoop** from RDBMS.
+        - *Batch*: **Sqoop** from RDBMS.
 
-        - _Real-time_: **Kafka** (or **Flume**) events.
+        - *Real-time*: **Kafka** (or **Flume**) events.
 
     2. **Store**
 

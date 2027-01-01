@@ -66,15 +66,15 @@ REST API rules:
 - `/users/U123`: the specific element
   </div>
   <div class="hb-col" markdown="block">
-_CRUD_ methods
+*CRUD* methods
 
-- _Create_: `POST`
+- *Create*: `POST`
 
-- _Read_: `GET`
+- *Read*: `GET`
 
-- _Update_: `PUT` (replace), `PATCH` (edit)
+- *Update*: `PUT` (replace), `PATCH` (edit)
 
-- _Delete_: `DELETE`
+- *Delete*: `DELETE`
   </div>
   <div class="hb-col" markdown="block">
 Errors
@@ -95,9 +95,9 @@ Errors
 Since APIs are exposed to the internet, anyone can **try** to call them.
 Security questions to answer:
 
-- _Who is calling me?_
+- *Who is calling me?*
 
-- _Are they allowed to do this?_
+- *Are they allowed to do this?*
 
 ### Authentication vs Authorization
 <div class="hb-row" markdown="block">

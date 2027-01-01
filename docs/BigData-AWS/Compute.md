@@ -57,9 +57,9 @@ AWS
 
     2. ECR ⟶ stores the image
 
-    3. ECS Task Definition (`Fargate`) ⟶ defines _what_ runs
+    3. ECS Task Definition (`Fargate`) ⟶ defines *what* runs
 
-    4. ECS Execution Mode (`Fargate`) ⟶ defines _how_ it runs
+    4. ECS Execution Mode (`Fargate`) ⟶ defines *how* it runs
 
         1. **Service** ⟶ long-running workload, detailed
 

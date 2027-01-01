@@ -89,6 +89,6 @@ word_count: 100
 
     **Local vs Managed**
 
-    - *Ollama*: “Run models _next to my code_ (on my laptop or container).”
+    - *Ollama*: “Run models *next to my code* (on my laptop or container).”
 
-    - ***Bedrock***: “Run models _outside my code_ (AWS runs them; I call an API).”
+    - ***Bedrock***: “Run models *outside my code* (AWS runs them; I call an API).”

@@ -147,7 +147,7 @@ Instead of choosing among various black-box tools for testing null hypotheses, w
 | --------------------------------- | ------------------------------------------------------------ | ---------------------------------------------- |
 | Are parameters random?            | No - the parameter is fixed; our estimator is random.        | Yes - reflects uncertainty we have about them. |
 | Where does probability come from? | Long-run frequency in repeated sampling.                     | Degree of belief; updated by Bayes’ rule.      |
-| Typical output                    | A point estimate + standard error or confidence interval.    | A _posterior distribution_ for the parameter.  |
+| Typical output                    | A point estimate + standard error or confidence interval.    | A *posterior distribution* for the parameter.  |
 | How to make decisions?            | Use rules with guaranteed error rates (e.g., 5 % test size). | Minimize expected loss under the posterior.    |
 
 | Step                          | Frequentist OLS                                          | Bayesian Regression                                                    |

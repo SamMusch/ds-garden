@@ -70,7 +70,7 @@ Over time:
 
 ### 2. Capabilities
 
-> **In essence:** Snowflake’s capabilities let you _store once, query anywhere, scale automatically,_ and _share securely._
+> **In essence:** Snowflake’s capabilities let you *store once, query anywhere, scale automatically,* and *share securely.*
 
 Core 3 categories:
 

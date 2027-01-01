@@ -92,7 +92,7 @@ Key rule:
 
 ---
 
-### 3) Learn access patterns _before_ schema design
+### 3) Learn access patterns *before* schema design
 
 With DynamoDB, you do this **backwards** compared to SQL.
 
@@ -104,7 +104,7 @@ Sequence:
 
 3. Design keys to support those lookups.
 
-4. Add secondary indexes _only if required_.
+4. Add secondary indexes *only if required*.
 
 If you design tables first, you will redesign them later.
 
@@ -136,9 +136,9 @@ These explain 90% of DynamoDB “mystery” problems.
 
 ### 6) Best starting resources (in order)
 
-1. AWS Docs: _“What is DynamoDB?”_
+1. AWS Docs: *“What is DynamoDB?”*
 
-2. AWS Docs: _Primary keys and data modeling_
+2. AWS Docs: *Primary keys and data modeling*
 
 3. One hands-on tutorial using the AWS Console or SDK
 
