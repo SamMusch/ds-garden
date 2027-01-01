@@ -1,9 +1,9 @@
 ---
+DateAdded: 2026-01-12 10:14:55
+DateCreated: 2026-01-12 10:14:29
+DateModified: 2026-04-04 13:16:25
 Topology: null
 ai_abstract: null
-kMDItemContentCreationDate: 2026-01-12 16:14:29 +0000
-kMDItemContentModificationDate: 2026-04-04 18:16:25 +0000
-kMDItemDateAdded: 2026-01-12 16:14:55 +0000
 kMDItemFSFinderFlags: '0'
 published: true
 reading_time: 0.4
