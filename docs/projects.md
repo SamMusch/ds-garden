@@ -12,13 +12,15 @@ tags: null
 word_count: 410
 ---
 
+### Independent Projects
+
 **Agentic RAG Application** (*LangGraph*, *FastAPI*, *Ollama*)
 
--  [Github Repository](https://github.com/SamMusch/llm_code)
+- [GitHub Repository](https://github.com/SamMusch/llm_code)
 
 - [[01-RAG-Intro]] - Notes
 
-An end-to-end retrieval-augmented generation (RAG) application that answers natural-language questions over a document collection and a Postgres database. A LangGraph agent uses semantic search (FAISS) and SQL tools to gather evidence, with guardrails that prompt the model to ground its answers in retrieved sources. The LLM and embedding models run locally through Ollama, with AWS Bedrock as an alternative provider. The application is containerized with Docker, served through a FastAPI streaming interface, and instrumented with OpenTelemetry and Grafana for observability.
+Built an end-to-end retrieval-augmented generation (RAG) application that answers natural-language questions over a document collection and a Postgres database. A LangGraph agent uses semantic search (FAISS) and SQL tools to gather evidence, with guardrails that prompt the model to ground its answers in retrieved sources. The LLM and embedding models run locally through Ollama, with AWS Bedrock as an alternative provider. The application is containerized with Docker, served through a FastAPI streaming interface, and instrumented with OpenTelemetry and Grafana for observability.
 
 ---
 
@@ -38,16 +40,16 @@ Developed an encoder-decoder LSTM to forecast daily household electricity consum
 
 - [Presentation Slides](https://docs.google.com/presentation/d/1bUKSU8vLlv2M4-dflHaJGDqiRqiWalr-/edit?usp=sharing&ouid=111023174892277357363&rtpof=true&sd=true)
 
-- [Github Repository](https://github.com/SamMusch/Predictive-Project-Time-Series)
+- [GitHub Repository](https://github.com/SamMusch/Predictive-Project-Time-Series)
 
 Forecasted daily visitor volume for 829 restaurants across Japan as part of a team project in Predictive Analytics (Fall 2019). We benchmarked ARIMA, Prophet, LightGBM, and a sequence-to-sequence LSTM, selecting LightGBM over XGBoost for its training efficiency on a large dataset. The final LSTM and LightGBM ensemble achieved the lowest error, with an RMSLE of 0.500 compared to 0.561 for the ARIMA baseline.
 
 ---
 
-**Campaign Effectiveness** (*Causal Inference*, *Propensity Score Matching*, *Difference-in-Differences*)
+**Marketing Campaign Effectiveness** (*Causal Inference*, *Propensity Score Matching*, *Difference-in-Differences*)
 
 - [Final Report with Code](https://htmlpreview.github.io/?https://github.com/SamMusch/00-Data-Science/blob/main/Marketing%20Causal%20Analysis.html)
 
 - [Kaggle Dataset](https://www.kaggle.com/bletchley/bank-marketing#balanced_bank.csv)
 
-Estimated the effect of bank telemarketing campaigns on customer deposits as part of a team project in Causal Inference. We compared two campaigns against a baseline group of all other campaigns, using propensity score matching to reduce selection bias from observed customer characteristics. After matching, one campaign showed 20.5% higher odds of a deposit than the baseline (p < 0.01), while the other showed no statistically significant difference. We then used difference-in-differences, supported by a placebo test, to measure how campaign performance shifted after a major political news event.
+Estimated the relative effectiveness of bank telemarketing campaigns in generating customer deposits as part of a team project in Causal Inference. We compared two campaigns against a baseline group of all other campaigns, using propensity score matching to reduce selection bias from observed customer characteristics. After matching, one campaign showed 20.5% higher odds of a deposit than the baseline (p < 0.01), while the other showed no statistically significant difference. We then used difference-in-differences, supported by a placebo test, to measure how campaign performance shifted after a major political news event.
